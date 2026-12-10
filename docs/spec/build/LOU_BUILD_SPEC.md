@@ -104,7 +104,7 @@ Rules: content problems never hold a review; missing client answers can, up to 3
 Done when (tests with a fake clock): day 3, 10 and 25 reminders each send once and stop after finish or unsubscribe; day 30 sends the limited review exactly once; a client who finishes on day 29 is delivered normally; the reopen fee gates only post-day-30 reopening; a replayed timer never sends a duplicate email.
 Payments: not in the first slice. Entitlement stays a yes or no fact (ADR-001); the reopen fee is the same credit mechanism with a settings value.
 
-## 10. Brick H: review layout (LAY-001 to LAY-003) , LOGIC BUILT (layout.ts); the "Did I get something wrong?" note is not built
+## 10. Brick H: review layout (LAY-001 to LAY-003) , LOGIC BUILT (layout.ts, feedback.ts)
 Order: Your top questions to ask your inspector (5) / More questions you may want to ask (to 25 total, ordered by importance, with "N more" notice if more exist) / marked-up report / What you told me / ready-to-send note for the inspector / thank-you / full detail. "Did I get something wrong?" on every finding saves a note with the case and a thank-you; it changes nothing automatically; no one replies to each one.
 The ready-to-send note is friendly and non-accusatory; the client sends it; we never contact inspectors (E44-1).
 Standing questions (RPT-004, E55): three questions about the inspector's license and training, how they reached their conclusion, and any medical information relied on appear in the note and the "More questions" list when the report does not already state the answer. Lou never asks the homeowner for medical information. If the report itself makes a health statement, Lou shows it as stated and adds the question "What is this health statement based on, and are you qualified to make it?" with the fixed doctor line; no verdict.
@@ -113,13 +113,13 @@ Done when: layout order test; cap and notice test (26 gaps shows 25 plus "1 more
 ## 11. Term library (TRM-001) , BUILT (terms.ts checks every drafted term); approvals pending
 File `docs/lou_terms.md` holds the drafts. Approved: moisture reading, types of water. Awaiting approval: spore count. Not drafted: scope of work, air sample, thermal camera, visible growth, remediation. Format per term: what it is / where it fits and what to expect / one question to ask / one line linking neighbors. Moisture is taught as water vapor, absorbed moisture, bulk water, with a dry reference. No published standard is named. Done when: a test fails any term lacking one of the three parts, and the wording filter passes all of them.
 
-## 12. Support and safety (SUP-001 to SUP-004) , SPEC
+## 12. Support and safety (SUP-001 to SUP-004) , COPY BUILT (support.ts: health line, five privacy lines); help contact and refund terms open
 - Failure path: kind message, free retry, automatic refund if it still fails (terms OPEN).
 - Health: Lou does not ask about or respond to health (E54). The question r17 is cut from the pool. No detection and no safe-line reply are built. APPROVED (E54): one fixed line in the limits statement already shown at the start (E28-1): "Lou can't speak to health. For health questions, please talk to your doctor." The reason-for-inspection option "A concern about health or comfort" (`data/rules/lou_conversation.json`) is a plain reason choice; KEPT by Cory 2026-12-09; Lou does not respond to it.
 - One help contact with a stated reply time for service problems (not report questions). OPEN: address and reply time.
 - Privacy note: five plain lines on the payment screen and in the greeting (kept two years then deleted; only the client and our software see it; never sold; no AI reads typed text; answers counted without names). Attorney approves final wording.
 
-## 13. Anonymous counts (CNT-001) , SPEC
+## 13. Anonymous counts (CNT-001) , LOGIC BUILT (counts.ts); counting refuses to run until the minimum group size is set (L18)
 After a case closes, write one row of category tags only: `{area, question_id_tag, answer_tag, gap_tag}` with no case id, no dates finer than the month, no text. Reports show industry-wide totals only and hide groups below the minimum size (L18, OPEN number). Never used to train a model.
 Done when: a test scans the row type for any free-text field and fails if one exists; a test proves small groups are hidden.
 
