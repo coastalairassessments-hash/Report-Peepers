@@ -34,7 +34,7 @@ One file `data/rules/lou_settings.json`, validated at load (fail closed, whole n
 | top_questions_count | 5 | E42 |
 | review_questions_max | 25 | E42 |
 | report_question_caps | {quick: 3, ten: 6, take_your_time: 10} | E33 |
-| complexity_follow_up_threshold | open (set from timings) | E39 |
+| complexity_follow_up_threshold | 8 (proposed start, tune from timings) | E39 |
 | extra_page_threshold / extra_page_cents | 150 / 26 | E06 |
 | retention_days | 730 | E18 |
 | checkin_days_after_delivery | 7 | E28-11 |
@@ -138,9 +138,9 @@ Fixed Lou text and questions translated once by Cory's translator; quotes stay E
 Each brick: write the tests first, keep typecheck and the whole suite green, one brick per commit.
 
 ## 16. Still needs Cory or the attorney before the matching brick
-- Reminder email wording (days 3, 10, 25) and the other email drafts.
-- Warm-line set; the safe line; remaining terms.
-- Complexity threshold, minimum group size (L18).
+- Email wording: DRAFTED in `docs/lou_emails.md` (Cory to approve, then attorney). Failure and refund terms still open (G05).
+- Remaining terms: DRAFTED in `docs/lou_terms.md` (Cory to approve). The safe line is gone (E54). Warm-line set: the three-line set is not yet written (Claude).
+- Complexity threshold: proposed starting value 8 opened follow-ups, a setting not code; tune from the first timed runs. Minimum group size (L18) stays with the attorney.
 - Refund terms (G05); deletion on request; the customer notice for a legal hold (L34).
 - Help contact and reply time.
 - Attorney: L21 to L23, L31 to L37, fee wording, counts wording.
