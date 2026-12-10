@@ -250,3 +250,11 @@ Separation steps still open, each needing Cory's own hand: (1) move the reposito
 
 ## E54. Lou does not address health (Cory, 2026-12-09)
 Cory: health issues are for a doctor, so Lou does not address them. This replaces E44 item 4 (the warm safe line when a client says someone is scared or unwell). Applied: Lou never asks about or responds to health matters; question r17 ("Has anyone at home felt differently, uncomfortable or unwell...") is cut from the pool; requirement SUP-002 is reworded (ID unchanged); the build spec drops safe-line detection, which also removes the conflict with E25 (typed text is never read). Approved by Cory 2026-12-09 ("Yes we want transparency"): one fixed line in the limits statement at the start, "Lou can't speak to health. For health questions, please talk to your doctor." Cory 2026-12-09 ("Keep it"): the reason-for-inspection option "A concern about health or comfort" stays as a plain reason choice; Lou does not respond to it. The attorney list item about r17 privacy (L24 area) is no longer needed for r17.
+
+## E55. Three standing questions about the inspector's basis (Cory, 2026-12-09)
+Cory asked for something that lets the client ask the inspector about credentials and background, how they reached their conclusion, and whether medical records were used. Applied as three standing questions for the client to ask the inspector, shown in the ready-to-send note and the "More questions" list whenever the report does not already state the answer:
+1. "What are your license and training, and what are you qualified to speak to? (Health questions are for a doctor.)"
+2. "How did you reach your conclusion, and what did you base it on?"
+3. "Did your conclusion rely on any medical information? If so, what, and are you qualified to interpret it? (Health questions are for a doctor.)"
+Rules: Lou only asks the inspector through the client; it never judges the answers, never asks the homeowner for medical records or health details, and stores nothing medical (consistent with E54 and E25). These reword and replace the existing license/training question in `docs/lou_questions/4 Who was involved.md` and the conclusion-support question, so the pool does not carry duplicates. Wording is for attorney review with the other client-facing text.
+
