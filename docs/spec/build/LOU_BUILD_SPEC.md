@@ -20,7 +20,7 @@ States for the client conversation and delivery (adds to the existing case state
 
 Clock anchors as recorded: the 30-day wait (E38) and the reminder days 3, 10, 25 (E40) count from the day the client leaves with core questions unanswered. The 30-day "add more answers" window (E34) counts from delivery. Johnathan: store both dates on the case; confirm with Cory if any test case is unclear.
 
-## 1. Settings (SET-001) , SPEC
+## 1. Settings (SET-001) , BUILT (src/lou/settings.ts, data/rules/lou_settings.json)
 One file `data/rules/lou_settings.json`, validated at load (fail closed, whole numbers, like `pipeline.json`):
 
 | Key | Value | Decision |
@@ -41,7 +41,7 @@ One file `data/rules/lou_settings.json`, validated at load (fail closed, whole n
 
 Done when: a test loads the file, rejects each bad value, and a second test proves no number above is hard-coded elsewhere (search the source for each literal).
 
-## 2. The question pool as data (TIM-002) , SPEC
+## 2. The question pool as data (TIM-002) , BUILT for 121 of 123 questions (src/lou/pool.ts, data/rules/lou_pool.json); answer options are drafts awaiting Cory; a02 and m01 take choices from the case
 Source: the reviewed pool (132 items, all marked Keep), now in the review page and `docs/lou_questions/`. Export once to `data/rules/lou_pool.json`, one record per question:
 
 ```json
@@ -55,7 +55,7 @@ Source: the reviewed pool (132 items, all marked Keep), now in the review page a
 - `learns`: category tags only (CNT-001).
 - Done when: a validator rejects duplicate ids, unknown areas, a follow-up that points nowhere, a tap question with no options, and any tier outside 0 to 3. The existing conversation walker (`interview/conversation.ts`) reads this file.
 
-## 3. Brick A: time choice and tiers (TIM-001 to TIM-003) , SPEC
+## 3. Brick A: time choice and tiers (TIM-001 to TIM-003) , LOGIC BUILT (packages/domain/src/lou/tiers.ts); screens not built
 Decision: E32, E30. Rules: after the greeting and the how-are-you check-in, show three buttons: Quick (about 5 minutes), 10-minute, Take your time, each with a one-line explanation. Save the tier on the case. The walker only offers questions at or below the tier. The client can raise or lower it at any point; nothing already answered is lost.
 Done when: a Quick client never sees a tier 2 or 3 question; changing to Take your time adds the missing questions without repeating answered ones; the choice is on the case record.
 
