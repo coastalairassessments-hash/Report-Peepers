@@ -1,0 +1,47 @@
+[
+  {
+    "event": "buying",
+    "when": "Client says they are buying a home",
+    "line": "Buying a home has a lot of moving parts. It's smart to look closely."
+  },
+  {
+    "event": "selling",
+    "when": "Client says they are selling",
+    "line": "Thanks for telling me. Let's make sure the report says what you need it to."
+  },
+  {
+    "event": "worried",
+    "when": "Client says they are worried or unsure",
+    "line": "That makes sense. Let's go through it one step at a time."
+  },
+  {
+    "event": "hard_to_follow",
+    "when": "Client says the report was hard to follow",
+    "line": "You're not alone in that. Lots of reports are hard to read, and that's what I'm here for."
+  },
+  {
+    "event": "not_given",
+    "when": "Client says they were not given something (photos, lab results, readings)",
+    "line": "Thanks for telling me. That's a good thing to ask about."
+  },
+  {
+    "event": "short_on_time",
+    "when": "Client says they are short on time",
+    "line": "No problem. We'll start with what matters most."
+  },
+  {
+    "event": "section_done",
+    "when": "Client finishes a section",
+    "line": "Thanks, that helps."
+  },
+  {
+    "event": "fix_this",
+    "when": "Client chooses \"Fix this\" on a read-back point",
+    "line": "Thanks for catching that. I'll get it right."
+  },
+  {
+    "event": "all_done",
+    "when": "Client finishes all questions",
+    "line": "That's everything I need. Thanks for your time."
+  }
+]

@@ -1,5 +1,7 @@
 # Lou's warm lines (draft; needs Cory's approval, then the attorney) , E28 item 6
 
+Canonical copy for the build: `data/rules/lou_warm_lines.json`.
+
 Rules: plain code picks a line from the client's tapped answers (never from typed text, E25). One line at a time, never two in a row, never repeated in a case. Lines acknowledge the client, never the inspector: Lou does not say whether the inspector did right or wrong (C01). No health talk (E54), no promises about outcomes, no fear words.
 
 | When (tapped answer) | Line |

@@ -1,5 +1,7 @@
 # Lou's email drafts (drafts; each needs Cory's approval, then the attorney)
 
+Canonical copy for the build: `data/rules/lou_emails.json` (keep both in step; edit the data file, then this page).
+
 Rules for every email (E34, E40, build spec section 9): a link, never the questions; replies are not read; one-tap unsubscribe on reminders; plain and friendly, no pressure, no health talk (E54). {name} is optional; {days_left} comes from the clock.
 
 ## Reminder, day 3

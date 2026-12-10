@@ -30,6 +30,7 @@ describe("lou settings (SET-001)", () => {
       extra_page_cents: 26,
       retention_days: 730,
       checkin_days_after_delivery: 7,
+      late_notice_lead_minutes: 15,
     });
   });
 

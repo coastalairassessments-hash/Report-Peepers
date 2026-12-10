@@ -1,0 +1,38 @@
+{
+  "reminder_3": {
+    "subject": "Your report review is waiting",
+    "body": "Hi {name},\nYou started your review with Lou and left a few questions for later. Pick up where you stopped any time in the next {days_left} days. It takes just a few minutes.\n[Continue my review]\nIf you would rather not get reminders, [stop them here].\nLou"
+  },
+  "reminder_10": {
+    "subject": "A few questions left for Lou",
+    "body": "Hi {name},\nLou still has a few questions about your report. Your answers help make your review more useful, and you can do them in any order.\n[Continue my review]  ({days_left} days left)\n[Stop reminders]\nLou"
+  },
+  "reminder_25": {
+    "subject": "{days_left} days left to finish your review",
+    "body": "Hi {name},\nYour link stays open for {days_left} more days. If you do not get to it, Lou will send your review with a short note saying which questions were not answered. You can reopen it later for {reopen_fee}.\n[Finish my review]\n[Stop reminders]\nLou"
+  },
+  "limited_review": {
+    "subject": "Your review is ready",
+    "body": "Hi {name},\nYour review is ready. Because a few questions were not answered, some of it is more general than it could be. Each part says what it is based on.\n[See my review]\nYou can answer the remaining questions later for {reopen_fee} and Lou will update it.\nLou"
+  },
+  "updated_review": {
+    "subject": "Your review is updated",
+    "body": "Hi {name},\nThanks for answering the rest. Your review now includes Part 2.\n[See my review]\nLou"
+  },
+  "late_notice": {
+    "subject": "Your review will be a little late",
+    "body": "Hi {name},\nLou needs a bit longer than the time we promised. Your new time is {new_time}. Nothing is needed from you.\nLou"
+  },
+  "check_in": {
+    "subject": "How did it go?",
+    "body": "Hi {name},\nA week ago Lou sent your review. How is it going with your inspector?\n[I asked my questions] [I have not yet] [I do not need to]\nThat is all we will ask.\nLou"
+  },
+  "failure_refund": {
+    "subject": "We could not read your report",
+    "body": "Hi {name},\nLou could not read your file. You can send it again at no charge. If it still does not work, we will refund your payment.\n[Send it again]\nLou"
+  },
+  "delivery": {
+    "subject": "Your review is ready",
+    "body": "Hi {name},\nYour review is ready. It opens with your top questions to ask your inspector.\n[See my review]\nThis link stays open until {closing_date}. You can add more answers any time before then and Lou will update your review. After that, reopening costs {reopen_fee}.\nLou"
+  }
+}

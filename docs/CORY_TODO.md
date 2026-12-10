@@ -48,3 +48,4 @@ Then: your final finishing pass, and share with Johnathan.
 - Decide whether Lou's conversation answers should show anywhere in the review or PDF (today they do not). (E25)
 - Attorney: E26 anonymous counts wording, checkbox or not, and industry-wide-only reporting.
 23. Approve or edit the draft answer options for 43 tap questions (`data/rules/lou_pool_options.json`). The other two (a02 promises, m01 skipped rooms) take their choices from the case. The "what we learn" tags are still empty and need filling before counts work.
+24. Answer the 15 questions in `docs/QUESTIONS_FOR_CORY.md` (each has my recommended answer; "yes to all" works).

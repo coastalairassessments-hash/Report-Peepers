@@ -16,6 +16,7 @@ export interface LouSettings {
   extra_page_cents: number;
   retention_days: number;
   checkin_days_after_delivery: number;
+  late_notice_lead_minutes: number;
 }
 
 const whole = (n: unknown, min: number): n is number => Number.isInteger(n) && (n as number) >= min;
@@ -33,6 +34,7 @@ const WHOLE_KEYS = [
   "extra_page_cents",
   "retention_days",
   "checkin_days_after_delivery",
+  "late_notice_lead_minutes",
 ] as const;
 
 /** Reads and strictly checks data/rules/lou_settings.json. Any bad or missing value throws (fail closed). */
