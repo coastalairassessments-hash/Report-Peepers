@@ -139,7 +139,7 @@ Each brick: write the tests first, keep typecheck and the whole suite green, one
 
 ## 16. Still needs Cory or the attorney before the matching brick
 - Email wording: DRAFTED in `docs/lou_emails.md` (Cory to approve, then attorney). Failure and refund terms still open (G05).
-- Remaining terms: DRAFTED in `docs/lou_terms.md` (Cory to approve). The safe line is gone (E54). Warm-line set: the three-line set is not yet written (Claude).
+- Remaining terms: DRAFTED in `docs/lou_terms.md` (Cory to approve). The safe line is gone (E54). Warm-line set: DRAFTED in `docs/lou_warm_lines.md` (Cory to approve).
 - Complexity threshold: proposed starting value 8 opened follow-ups, a setting not code; tune from the first timed runs. Minimum group size (L18) stays with the attorney.
 - Refund terms (G05); deletion on request; the customer notice for a legal hold (L34).
 - Help contact and reply time.
