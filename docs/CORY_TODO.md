@@ -7,7 +7,7 @@ Only things that need your hand, judgment or license. Everything else is built.
 19. Approve or edit proposed decisions E46 to E52 and E56 (Pro). Recommend E50 and E51 first.
 20. Move the repo and vault to a new GitHub account not named after any other business (your sign-in needed). Separation steps in E53.
 21. Attorney: add Pro items, health wording (E54, E55), fee and refund wording (G05), retention terms.
-22. Remaining term drafts, warm-line set, reminder email wording, complexity threshold, help contact and reply time (build spec section 16).
+22. Approve or edit the drafts: terms 2 to 7 (`docs/lou_terms.md`), emails (`docs/lou_emails.md`), warm lines (`docs/lou_warm_lines.md`). Confirm the complexity threshold start value of 8. Give the help contact address (a Looky Lou address, not another business) and pick the reply time (I recommend within 1 business day).
 
 ## Vault (private repo: report-peepers-vault)
 1. Rights decisions: fill the last column of `records/RIGHTS_WORKLIST.csv` (cleared / cite_only / do_not_use). Start with the 13 likely-protected sources at the top.
