@@ -4,6 +4,9 @@
 import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Hand-written answer options (draft, awaiting Cory) for tap questions the Type line cannot fix.
+const extra = JSON.parse(readFileSync("data/rules/lou_pool_options.json", "utf8"));
+
 const dir = "docs/lou_questions";
 const AREAS = ["start", "agreed", "why", "who", "done", "building", "since"];
 const TIERS = [["Always", 0], ["Quick", 1], ["10 minutes", 2], ["Take your time", 3]];
@@ -35,7 +38,11 @@ for (const f of files) {
     else if (/^yes \/|^better \/ same/.test(type)) {
       kind = "tap";
       options = type.replace(/, then typed.*$/, "").split(" / ").map((s) => s.trim());
-    } else { pending.push({ id, area, type, tier, text }); continue; }
+    } else if (extra[id]) {
+      kind = "tap";
+      options = extra[id].options;
+      if (extra[id].multi) base.multi = true;
+    } else { pending.push({ id, area, type, tier, text, reason: "choices come from the case, not a fixed list" }); continue; }
     pool.push(options ? { ...base, kind, options } : { ...base, kind });
   }
 }

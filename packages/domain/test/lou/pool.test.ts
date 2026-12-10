@@ -72,4 +72,15 @@ describe("lou question pool (TIM-002)", () => {
     expect(pending.every((p) => !ids.has(p.id))).toBe(true);
     expect(pool.length + pending.length).toBe(123);
   });
+
+  it("allows multi only on a tap question with at least two options", () => {
+    expect(() => loadLouPool(withChange((q) => { q[3]!.multi = true; }))).not.toThrow();
+    expect(() => loadLouPool(withChange((q) => { q[2]!.multi = true; }))).toThrow(/multi/);
+    expect(() => loadLouPool(withChange((q) => { q[0]!.multi = true; }))).toThrow(/multi/);
+  });
+
+  it("the shipped pool leaves only the two questions whose choices come from the case", () => {
+    const pending = JSON.parse(readFileSync(resolve(import.meta.dirname, "../../../../data/rules/lou_pool.pending.json"), "utf8")) as { id: string }[];
+    expect(pending.map((p) => p.id).sort()).toEqual(["a02", "m01"]);
+  });
 });

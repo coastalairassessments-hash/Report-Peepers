@@ -1,0 +1,393 @@
+{
+  "s00b": {
+    "options": [
+      "Worried",
+      "Frustrated",
+      "Unsure",
+      "Okay",
+      "Relieved"
+    ]
+  },
+  "s00c": {
+    "options": [
+      "A few minutes (about 5)",
+      "About 10 minutes",
+      "Take your time"
+    ]
+  },
+  "s01": {
+    "options": [
+      "Understanding the report",
+      "Knowing what to ask the inspector",
+      "Spotting what may be missing",
+      "Deciding what to do next",
+      "Something else"
+    ],
+    "multi": true
+  },
+  "s03": {
+    "options": [
+      "Brand new to it",
+      "I know a little",
+      "I read them often"
+    ]
+  },
+  "a10": {
+    "options": [
+      "A friend",
+      "A web search",
+      "A realtor",
+      "An insurance company",
+      "Something else"
+    ]
+  },
+  "r01": {
+    "options": [
+      "A smell",
+      "A stain",
+      "A leak",
+      "Buying",
+      "Selling",
+      "An insurance claim",
+      "Renting",
+      "Peace of mind",
+      "How someone felt at home",
+      "Something else"
+    ],
+    "multi": true
+  },
+  "r04": {
+    "options": [
+      "Bathroom",
+      "Kitchen",
+      "Bedroom",
+      "Living area",
+      "Closet",
+      "Attic",
+      "Garage",
+      "Crawlspace",
+      "Outside",
+      "Whole house"
+    ],
+    "multi": true
+  },
+  "r06": {
+    "options": [
+      "A leak",
+      "A storm",
+      "A flood",
+      "A repair",
+      "A move",
+      "None of these"
+    ],
+    "multi": true
+  },
+  "r07": {
+    "options": [
+      "I own it",
+      "I rent it",
+      "I'm thinking of buying it"
+    ]
+  },
+  "r08": {
+    "options": [
+      "A realtor",
+      "An insurance company",
+      "A landlord",
+      "A lender",
+      "A lawyer",
+      "A family member",
+      "No one else"
+    ],
+    "multi": true
+  },
+  "r10": {
+    "options": [
+      "Decide on a purchase",
+      "File a claim",
+      "Plan a repair",
+      "Ask for a fix",
+      "Feel at ease",
+      "Something else"
+    ],
+    "multi": true
+  },
+  "r14": {
+    "options": [
+      "Right away",
+      "Within a week",
+      "Within a month",
+      "No rush"
+    ]
+  },
+  "r15": {
+    "options": [
+      "A lot",
+      "Some",
+      "Not much"
+    ]
+  },
+  "r16": {
+    "options": [
+      "Yes",
+      "No",
+      "Not sure"
+    ]
+  },
+  "p01": {
+    "options": [
+      "The inspector themselves",
+      "An office person",
+      "An online form",
+      "Someone else"
+    ]
+  },
+  "p04": {
+    "options": [
+      "One",
+      "Two",
+      "More than two"
+    ]
+  },
+  "p05": {
+    "options": [
+      "The whole visit",
+      "Part of it",
+      "Not at all"
+    ]
+  },
+  "p06": {
+    "options": [
+      "A family member",
+      "A realtor",
+      "A contractor",
+      "The landlord",
+      "No one else"
+    ],
+    "multi": true
+  },
+  "p07": {
+    "options": [
+      "A plumber",
+      "A roofer",
+      "A cleanup crew",
+      "Someone else",
+      "No one"
+    ],
+    "multi": true
+  },
+  "p08": {
+    "options": [
+      "Me",
+      "The owner",
+      "A landlord",
+      "An insurer",
+      "The inspector",
+      "Not sure"
+    ]
+  },
+  "p10": {
+    "options": [
+      "Just me",
+      "A realtor",
+      "An insurer",
+      "A lawyer",
+      "A contractor",
+      "Others"
+    ],
+    "multi": true
+  },
+  "p15": {
+    "options": [
+      "A card",
+      "A handout",
+      "A summary",
+      "A list of next steps",
+      "Nothing"
+    ],
+    "multi": true
+  },
+  "m02": {
+    "options": [
+      "The attic",
+      "The crawlspace",
+      "The garage",
+      "Under the sinks"
+    ],
+    "multi": true
+  },
+  "c01": {
+    "options": [
+      "A house",
+      "A condo",
+      "A townhome",
+      "An apartment",
+      "A mobile home"
+    ]
+  },
+  "c02": {
+    "options": [
+      "Under 10 years",
+      "10 to 30 years",
+      "30 to 60 years",
+      "Older than 60 years"
+    ]
+  },
+  "c03": {
+    "options": [
+      "A leak",
+      "A flood",
+      "A storm",
+      "A past mold problem",
+      "None that I know of"
+    ],
+    "multi": true
+  },
+  "c04": {
+    "options": [
+      "Dry",
+      "Humid",
+      "Rainy",
+      "Stormy"
+    ]
+  },
+  "c05": {
+    "options": [
+      "Yes",
+      "No",
+      "Not sure"
+    ]
+  },
+  "c06": {
+    "options": [
+      "Yes",
+      "No",
+      "Not sure"
+    ]
+  },
+  "c07": {
+    "options": [
+      "Yes",
+      "No",
+      "Not sure"
+    ]
+  },
+  "c08": {
+    "options": [
+      "Lived in",
+      "Furnished",
+      "Empty"
+    ]
+  },
+  "c09": {
+    "options": [
+      "Stored boxes",
+      "Furniture",
+      "A locked room",
+      "A blocked attic hatch",
+      "Nothing was in the way"
+    ],
+    "multi": true
+  },
+  "c10": {
+    "options": [
+      "Cleaning",
+      "Painting",
+      "New flooring",
+      "A repair",
+      "Nothing"
+    ],
+    "multi": true
+  },
+  "c14": {
+    "options": [
+      "Cooking",
+      "Cleaning",
+      "Pets",
+      "Smoking",
+      "Construction nearby",
+      "Nothing"
+    ],
+    "multi": true
+  },
+  "c15": {
+    "options": [
+      "A pool",
+      "A spa",
+      "A humidifier",
+      "A big aquarium",
+      "Lots of plants",
+      "None of these"
+    ],
+    "multi": true
+  },
+  "c16": {
+    "options": [
+      "Days",
+      "Weeks",
+      "Months",
+      "It was lived in"
+    ]
+  },
+  "c17": {
+    "options": [
+      "Damp",
+      "Dry",
+      "About normal"
+    ]
+  },
+  "w01": {
+    "options": [
+      "The same day",
+      "Within a few days",
+      "Within a week",
+      "Longer"
+    ]
+  },
+  "w10": {
+    "options": [
+      "A new stain",
+      "A leak",
+      "A smell",
+      "A repair",
+      "Nothing"
+    ],
+    "multi": true
+  },
+  "w11": {
+    "options": [
+      "Repairs",
+      "Cleanup",
+      "A new test",
+      "Nothing"
+    ],
+    "multi": true
+  },
+  "w14": {
+    "options": [
+      "Decide on a purchase",
+      "Plan a repair",
+      "File a claim",
+      "Ask for a fix",
+      "Nothing yet"
+    ],
+    "multi": true
+  },
+  "w16": {
+    "options": [
+      "Talk to the inspector",
+      "Hire someone",
+      "Wait and watch",
+      "Not sure"
+    ]
+  },
+  "w17": {
+    "options": [
+      "Very unhappy",
+      "Unhappy",
+      "Okay",
+      "Happy",
+      "Very happy"
+    ]
+  }
+}

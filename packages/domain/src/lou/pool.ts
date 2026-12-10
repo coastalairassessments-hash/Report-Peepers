@@ -13,6 +13,8 @@ export interface PoolQuestion {
   kind: "tap" | "typed";
   text: string;
   options?: string[];
+  /** Tap all that fit (tap questions with two or more options only). */
+  multi?: boolean;
   opens?: string[];
   learns: string[];
   why_group: string;
@@ -43,6 +45,7 @@ export function loadLouPool(path = resolve(import.meta.dirname, "../../../../dat
     if (typeof q.text !== "string" || q.text.trim() === "") bad(`${q.id}: text is required.`);
     if (HEALTH.test(q.text)) bad(`${q.id}: Lou does not ask health questions (E54).`);
     if (q.kind === "tap" && (!Array.isArray(q.options) || q.options.length === 0)) bad(`${q.id}: a tap question needs options.`);
+    if (q.multi !== undefined && (q.multi !== true || q.kind !== "tap" || (q.options?.length ?? 0) < 2)) bad(`${q.id}: multi is only for a tap question with two or more options.`);
     for (const o of q.opens ?? []) if (!ids.has(o)) bad(`${q.id}: opens ${o}, which does not exist.`);
     if (!Array.isArray(q.learns) || !q.learns.every((t) => typeof t === "string" && TAG.test(t))) {
       bad(`${q.id}: learns holds category tags only (lowercase, no spaces).`);
