@@ -2,7 +2,7 @@
 
 Status key: BUILT = in the repo and tested. SPEC = written here, not built. OPEN = needs Cory or the attorney first.
 
-## 0. The shape of one case (after payment)
+## 0. The shape of one case (after payment) , MOVES BUILT (src/lou/stages.ts)
 
 States for the client conversation and delivery (adds to the existing case state machine; never replaces it):
 

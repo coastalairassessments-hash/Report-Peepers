@@ -21,3 +21,5 @@ Settings, question pool (121 of 123), time choice and tiers, fixed copy and warm
 13. Draft answer options for 43 tap questions are in `data/rules/lou_pool_options.json`. Please skim and change any.
 14. The health-word check no longer includes "doctor", because question a19 asks about the inspector's own limits. Recommend: keep.
 15. Still open from before: help contact address and reply time (recommend a Looky Lou address, reply within 1 business day), refund terms (G05), min group size (L18), second licensed reviewer, sample reports.
+16. Stage moves (`packages/domain/src/lou/stages.ts`). I wrote the allowed moves from the case table in the build spec. Two I had to assume: a delivered review can go back to questioning (the client adds answers inside the 30 days, E34), and a reopened case ends at core_done and then goes through review_ready again for the "Part 2" update. Recommend: keep.
+17. Review done by me only, not a separate reviewer. The chief software engineer's review should start with `packages/domain/src/lou/` and `data/rules/lou_*.json`.
