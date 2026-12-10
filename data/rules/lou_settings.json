@@ -1,0 +1,16 @@
+{
+  "delivery_estimate_hours": 2,
+  "wait_window_days": 30,
+  "link_window_days": 30,
+  "reminder_days": [3, 10, 25],
+  "reopen_fee_cents": 900,
+  "reopen_window_days": 30,
+  "top_questions_count": 5,
+  "review_questions_max": 25,
+  "report_question_caps": { "quick": 3, "ten": 6, "take_your_time": 10 },
+  "complexity_follow_up_threshold": 8,
+  "extra_page_threshold": 150,
+  "extra_page_cents": 26,
+  "retention_days": 730,
+  "checkin_days_after_delivery": 7
+}
