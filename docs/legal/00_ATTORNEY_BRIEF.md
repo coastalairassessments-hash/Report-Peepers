@@ -25,7 +25,7 @@ A homeowner uploads a mold or moisture inspection report they received from an i
 Warm, plain, never accusing. Gaps are phrased as questions with a reason. Words such as "wrong," "miscited," "failed," "negligent," "compliant" are not used. Missing information is never treated as proof that work was not done. See docs/expert/VOICE_RULE.md.
 
 ## 5. Business relationships to disclose
-Cory (J. Cory) owns ArcSys LLC, which also develops IndoorIQ (inspection reporting software), and operates Coastal Air Assessments, a licensed mold assessor business. Report Peepers is intended to (a) help homeowners understand reports, (b) over time encourage better reports, and (c) produce anonymous trend counts that inform IndoorIQ. IndoorIQ is not promoted inside the homeowner review. [ATTORNEY: required disclosures; whether "independent second opinion" can be claimed.]
+Cory (J. Cory) owns ArcSys LLC, which also develops IndoorIQ (inspection reporting software). Report Peepers is intended to (a) help homeowners understand reports, (b) over time encourage better reports, and (c) produce anonymous trend counts that inform IndoorIQ. IndoorIQ is not promoted inside the homeowner review. [ATTORNEY: required disclosures; whether "independent second opinion" can be claimed.]
 
 ## 6. Questions for counsel
 Existing list: docs/LEGAL_REVIEW.md (L01 to L20). Highest priority for launch, plus new items:
