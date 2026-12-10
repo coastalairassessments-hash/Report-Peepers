@@ -116,7 +116,7 @@ LAY-002,Review layout,P0,confirmed,Review order,"Top questions, marked-up report
 LAY-003,Review layout,P1,confirmed,Did I get something wrong button,"Every finding has the button; the note is saved with the case and does not change the review automatically (E28 item 9).",
 TRM-001,Term library,P1,confirmed,Terms explained in three parts,"Each term has what it is, where it fits and what to expect, and one question to ask; approved text only; no published standard named (E36).",
 SUP-001,Support,P0,confirmed,Failure path,"An unreadable file or our own failure gets a kind message, a free retry and an automatic refund if it still fails; refund terms need the attorney (E44 item 3).",
-SUP-002,Support,P1,confirmed,Safe line on fear or illness,"If a client says they or someone at home is scared or unwell, Lou answers warmly, gives no medical advice and points to their doctor (E44 item 4).",
+SUP-002,Support,P1,confirmed,Lou does not address health,"Lou never asks about or responds to health matters; the question r17 is cut; health questions are for a doctor (E54, replaces E44 item 4).",
 SUP-003,Support,P1,confirmed,One help contact,"One help contact for problems with the service itself with a stated reply time; not for questions about the report (E44 item 5).",
 SUP-004,Support,P1,confirmed,Plain privacy note,"Payment screen and greeting show five plain lines about what is kept, who sees it and for how long; attorney approves final wording (E28 item 10).",
 CNT-001,Anonymous counts,P0,confirmed,Category tags only,"Only category tags are counted; never names, addresses, inspector or company names, or typed text; results shown industry-wide only (E26).",
