@@ -3,6 +3,9 @@
 Living plan. Update status here as work lands. Detailed task plans live in `docs/superpowers/plans/`.
 Rules: plan first, no code without Cory's approval, typecheck and tests green before each next step.
 
+## Added 2026-12-09
+Homeowner build specs written (`docs/spec/build/`). Looky Lou Pro proposed and reconciled with ADR-001 (`docs/spec/pro/`, E46 to E52, E56): spec only, after the homeowner product is proven. Both are on branch `pro-inspector-companion-proposal`, not yet merged.
+
 ## Phases
 
 | # | Phase | Status | Needs from outside |
