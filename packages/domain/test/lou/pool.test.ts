@@ -84,3 +84,10 @@ describe("lou question pool (TIM-002)", () => {
     expect(pending.map((p) => p.id).sort()).toEqual(["a02", "m01"]);
   });
 });
+
+describe("what-we-learn tags (Q11)", () => {
+  const SKIP = ["s00a", "s00b", "s00c", "w19"];
+  it("every shipped question has at least one category tag, except greeting, mood, time and closing", () => {
+    for (const q of loadLouPool()) if (!SKIP.includes(q.id)) expect(q.learns.length, q.id).toBeGreaterThan(0);
+  });
+});

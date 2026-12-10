@@ -17,6 +17,7 @@
     "take_your_time": 10
   },
   "complexity_follow_up_threshold": 8,
+  "many_gaps_threshold": 10,
   "extra_page_threshold": 150,
   "extra_page_cents": 26,
   "retention_days": 730,

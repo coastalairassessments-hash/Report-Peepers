@@ -26,12 +26,19 @@ describe("lou settings (SET-001)", () => {
       review_questions_max: 25,
       report_question_caps: { quick: 3, ten: 6, take_your_time: 10 },
       complexity_follow_up_threshold: 8,
+      many_gaps_threshold: 10,
       extra_page_threshold: 150,
       extra_page_cents: 26,
       retention_days: 730,
       checkin_days_after_delivery: 7,
       late_notice_lead_minutes: 15,
     });
+  });
+
+  it("rejects a missing many_gaps_threshold, naming it", () => {
+    const o = good();
+    delete o.many_gaps_threshold;
+    expect(() => loadLouSettings(tmpWith(o))).toThrow(/many_gaps_threshold/);
   });
 
   it("rejects a missing key, naming it", () => {

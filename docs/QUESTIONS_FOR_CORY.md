@@ -1,3 +1,6 @@
+> 2026-12-10: Cory approved all 17 recommended answers ("yes to all"). Edits can come later.
+> Built from them: read-back sentences (`data/rules/lou_readback.json`), pool tags (`data/rules/lou_pool_tags.json`), `many_gaps_threshold` 10. Still to do: warm-line event mapping (Q9), a02/m01 with screens (Q12).
+
 # Questions for Cory (built while you were away, 2026-12-10)
 
 Each has my recommended answer. Say "yes to all" or change any. Nothing here blocks the next brick; every choice below is reversible and kept in data or one small function.

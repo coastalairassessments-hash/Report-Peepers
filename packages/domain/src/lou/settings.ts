@@ -12,6 +12,7 @@ export interface LouSettings {
   review_questions_max: number;
   report_question_caps: { quick: number; ten: number; take_your_time: number };
   complexity_follow_up_threshold: number;
+  many_gaps_threshold: number;
   extra_page_threshold: number;
   extra_page_cents: number;
   retention_days: number;
@@ -30,6 +31,7 @@ const WHOLE_KEYS = [
   "top_questions_count",
   "review_questions_max",
   "complexity_follow_up_threshold",
+  "many_gaps_threshold",
   "extra_page_threshold",
   "extra_page_cents",
   "retention_days",
