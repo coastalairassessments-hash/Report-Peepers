@@ -114,7 +114,7 @@ File `docs/lou_terms.md` holds the drafts. Approved: moisture reading, types of 
 
 ## 12. Support and safety (SUP-001 to SUP-004) , SPEC
 - Failure path: kind message, free retry, automatic refund if it still fails (terms OPEN).
-- Health: Lou does not ask about or respond to health (E54). The question r17 is cut from the pool. No detection and no safe-line reply are built. APPROVED (E54): one fixed line in the limits statement already shown at the start (E28-1): "Lou can't speak to health. For health questions, please talk to your doctor." The reason-for-inspection option "A concern about health or comfort" (`data/rules/lou_conversation.json`) is a plain reason choice; OPEN whether it stays.
+- Health: Lou does not ask about or respond to health (E54). The question r17 is cut from the pool. No detection and no safe-line reply are built. APPROVED (E54): one fixed line in the limits statement already shown at the start (E28-1): "Lou can't speak to health. For health questions, please talk to your doctor." The reason-for-inspection option "A concern about health or comfort" (`data/rules/lou_conversation.json`) is a plain reason choice; KEPT by Cory 2026-12-09; Lou does not respond to it.
 - One help contact with a stated reply time for service problems (not report questions). OPEN: address and reply time.
 - Privacy note: five plain lines on the payment screen and in the greeting (kept two years then deleted; only the client and our software see it; never sold; no AI reads typed text; answers counted without names). Attorney approves final wording.
 
