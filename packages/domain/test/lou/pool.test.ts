@@ -53,6 +53,7 @@ describe("lou question pool (TIM-002)", () => {
   it("rejects a health question (E54) but allows ordinary words like will and still", () => {
     expect(() => loadLouPool(withChange((q) => { q[3]!.text = "Has anyone at home felt sick?"; }))).toThrow(/health/);
     expect(() => loadLouPool(withChange((q) => { q[3]!.text = "Will the work still be finished?"; }))).not.toThrow();
+    expect(() => loadLouPool(withChange((q) => { q[3]!.text = 'Did the inspector say "I\'m not a doctor" about their limits?'; }))).not.toThrow();
   });
 
   it("questionsForTier keeps tiers at or below the asked tier, in area then order", () => {
@@ -60,5 +61,15 @@ describe("lou question pool (TIM-002)", () => {
     const ids = questionsForTier(pool, 1).map((q) => q.id);
     expect(ids).toEqual(["s00a", "a01", "a01a"]);
     expect(questionsForTier(pool, 3)).toHaveLength(6);
+  });
+
+  it("the shipped pool loads, has no r17, and together with the pending list covers all 123 kept questions", () => {
+    const pool = loadLouPool();
+    const pending = JSON.parse(readFileSync(resolve(import.meta.dirname, "../../../../data/rules/lou_pool.pending.json"), "utf8")) as { id: string }[];
+    const ids = new Set(pool.map((q) => q.id));
+    expect(ids.has("r17")).toBe(false);
+    expect(pending.some((p) => p.id === "r17")).toBe(false);
+    expect(pending.every((p) => !ids.has(p.id))).toBe(true);
+    expect(pool.length + pending.length).toBe(123);
   });
 });

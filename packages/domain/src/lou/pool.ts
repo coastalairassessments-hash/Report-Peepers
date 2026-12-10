@@ -21,7 +21,7 @@ export interface PoolQuestion {
 
 const TAG = /^[a-z0-9_]+(:[a-z0-9_]+)?$/;
 // Whole words only, so "will" and "still" are fine (E54: Lou does not ask about health).
-const HEALTH = /\b(health|sick|ill|illness|unwell|doctor|symptoms?)\b/i;
+const HEALTH = /\b(health|sick|ill|illness|unwell|symptoms?)\b/i;
 
 /** Reads and strictly checks the question pool. Any problem throws (fail closed). */
 export function loadLouPool(path = resolve(import.meta.dirname, "../../../../data/rules/lou_pool.json")): PoolQuestion[] {

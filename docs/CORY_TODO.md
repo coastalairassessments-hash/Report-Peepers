@@ -47,3 +47,4 @@ Then: your final finishing pass, and share with Johnathan.
 
 - Decide whether Lou's conversation answers should show anywhere in the review or PDF (today they do not). (E25)
 - Attorney: E26 anonymous counts wording, checkbox or not, and industry-wide-only reporting.
+23. Answer options for 45 tap questions (listed in `data/rules/lou_pool.pending.json`): Claude can propose them for your approval, one area at a time. 78 questions are already in `data/rules/lou_pool.json`; their "what we learn" tags are still empty and need filling.

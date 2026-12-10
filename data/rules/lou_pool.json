@@ -1,0 +1,1113 @@
+[
+  {
+    "id": "s00a",
+    "area": "start",
+    "order": 1,
+    "tier": 0,
+    "text": "Hi, I'm Lou. Thanks for letting me help you with this. I'll take a good look at your report, and I'd like to hear your side too. Skip anything you'd rather not answer.",
+    "learns": [],
+    "why_group": "start",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "OK"
+    ]
+  },
+  {
+    "id": "s02",
+    "area": "start",
+    "order": 5,
+    "tier": 1,
+    "text": "In your own words, what are you wondering about or unsure about?",
+    "learns": [],
+    "why_group": "start",
+    "source": "draft",
+    "kind": "typed"
+  },
+  {
+    "id": "s04",
+    "area": "start",
+    "order": 7,
+    "tier": 3,
+    "text": "Is there a word, a number, or a line in the report that you want explained?",
+    "learns": [],
+    "why_group": "start",
+    "source": "draft",
+    "kind": "typed"
+  },
+  {
+    "id": "s05",
+    "area": "start",
+    "order": 8,
+    "tier": 2,
+    "text": "Does anything feel missing from the report?",
+    "learns": [],
+    "why_group": "start",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "s06",
+    "area": "start",
+    "order": 9,
+    "tier": 3,
+    "text": "Is there something you were told that doesn't quite add up for you?",
+    "learns": [],
+    "why_group": "start",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "s07",
+    "area": "start",
+    "order": 10,
+    "tier": 3,
+    "text": "Have you already talked with the inspector about your questions?",
+    "learns": [],
+    "why_group": "start",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no"
+    ]
+  },
+  {
+    "id": "s08",
+    "area": "start",
+    "order": 11,
+    "tier": 1,
+    "text": "Is there a question you've been nervous or unsure about asking the inspector? If so, what is it?",
+    "learns": [],
+    "why_group": "start",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no"
+    ]
+  },
+  {
+    "id": "s09",
+    "area": "start",
+    "order": 12,
+    "tier": 2,
+    "text": "What would a good outcome look like for you?",
+    "learns": [],
+    "why_group": "start",
+    "source": "draft",
+    "kind": "typed"
+  },
+  {
+    "id": "s10",
+    "area": "start",
+    "order": 13,
+    "tier": 3,
+    "text": "Anything else you'd like Lou to keep in mind while he looks at your report?",
+    "learns": [],
+    "why_group": "start",
+    "source": "draft",
+    "kind": "typed"
+  },
+  {
+    "id": "a01",
+    "area": "agreed",
+    "order": 1,
+    "tier": 1,
+    "text": "Did the inspector tell you anything out loud, in person or on the phone, about what they would or wouldn't check? Even a small comment helps.",
+    "learns": [],
+    "why_group": "agreed",
+    "source": "built",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "a03",
+    "area": "agreed",
+    "order": 3,
+    "tier": 2,
+    "text": "What did they say they would look at?",
+    "learns": [],
+    "why_group": "agreed",
+    "source": "built",
+    "kind": "typed"
+  },
+  {
+    "id": "a04",
+    "area": "agreed",
+    "order": 4,
+    "tier": 2,
+    "text": "What did they say they wouldn't look at? Tell it the way you remember it.",
+    "learns": [],
+    "why_group": "agreed",
+    "source": "built",
+    "kind": "typed"
+  },
+  {
+    "id": "a05",
+    "area": "agreed",
+    "order": 5,
+    "tier": 2,
+    "text": "How long did they say it would take, and about how long were they there?",
+    "learns": [],
+    "why_group": "agreed",
+    "source": "built",
+    "kind": "typed"
+  },
+  {
+    "id": "a06",
+    "area": "agreed",
+    "order": 6,
+    "tier": 2,
+    "text": "What did they say the price or package included, and what was left out?",
+    "learns": [],
+    "why_group": "agreed",
+    "source": "built",
+    "kind": "typed"
+  },
+  {
+    "id": "a07",
+    "area": "agreed",
+    "order": 7,
+    "tier": 2,
+    "text": "Which areas did they say they couldn't get to, and what was the reason they gave?",
+    "learns": [],
+    "why_group": "agreed",
+    "source": "built",
+    "kind": "typed"
+  },
+  {
+    "id": "a08",
+    "area": "agreed",
+    "order": 8,
+    "tier": 2,
+    "text": "What did they tell you they saw or found? Even a rough memory helps.",
+    "learns": [],
+    "why_group": "agreed",
+    "source": "built",
+    "kind": "typed"
+  },
+  {
+    "id": "a09",
+    "area": "agreed",
+    "order": 9,
+    "tier": 3,
+    "text": "Tell us what you remember.",
+    "learns": [],
+    "why_group": "agreed",
+    "source": "built",
+    "kind": "typed"
+  },
+  {
+    "id": "a11",
+    "area": "agreed",
+    "order": 11,
+    "tier": 3,
+    "text": "Before you booked, what did you ask them, if anything? Even \"how much will it cost?\" counts.",
+    "learns": [],
+    "why_group": "agreed",
+    "source": "draft",
+    "kind": "typed"
+  },
+  {
+    "id": "a12",
+    "area": "agreed",
+    "order": 12,
+    "tier": 3,
+    "text": "Did they explain what the inspection was for, in plain words?",
+    "learns": [],
+    "why_group": "agreed",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "kind of",
+      "no"
+    ]
+  },
+  {
+    "id": "a13",
+    "area": "agreed",
+    "order": 13,
+    "tier": 2,
+    "text": "Did you tell them what you were worried about? If yes, what was it?",
+    "learns": [],
+    "why_group": "agreed",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no"
+    ]
+  },
+  {
+    "id": "a14",
+    "area": "agreed",
+    "order": 14,
+    "tier": 2,
+    "text": "Did they say they would use any tools, like a moisture meter or a camera?",
+    "learns": [],
+    "why_group": "agreed",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "don't remember"
+    ]
+  },
+  {
+    "id": "a15",
+    "area": "agreed",
+    "order": 15,
+    "tier": 3,
+    "text": "Did they say whether lab testing, like air samples, would be part of it?",
+    "learns": [],
+    "why_group": "agreed",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "a16",
+    "area": "agreed",
+    "order": 16,
+    "tier": 3,
+    "text": "Were you told what the report would look like or when you'd get it?",
+    "learns": [],
+    "why_group": "agreed",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "a17",
+    "area": "agreed",
+    "order": 17,
+    "tier": 3,
+    "text": "Did anyone say what would happen after the report, like repairs or a re-check?",
+    "learns": [],
+    "why_group": "agreed",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "a18",
+    "area": "agreed",
+    "order": 18,
+    "tier": 2,
+    "text": "Did you sign or click anything on the day, like an agreement or a form?",
+    "learns": [],
+    "why_group": "agreed",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "a19",
+    "area": "agreed",
+    "order": 19,
+    "tier": 3,
+    "text": "Did the inspector say anything about their own limits, like \"I'm not a doctor\" or \"I can't say if it's safe\"?",
+    "learns": [],
+    "why_group": "agreed",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "a20",
+    "area": "agreed",
+    "order": 20,
+    "tier": 1,
+    "text": "Is there anything you were hoping they'd tell you that they didn't?",
+    "learns": [],
+    "why_group": "agreed",
+    "source": "draft",
+    "kind": "typed"
+  },
+  {
+    "id": "r02",
+    "area": "why",
+    "order": 2,
+    "tier": 3,
+    "text": "About when did you first notice something, or first start to wonder?",
+    "learns": [],
+    "why_group": "why",
+    "source": "draft",
+    "kind": "typed"
+  },
+  {
+    "id": "r03",
+    "area": "why",
+    "order": 3,
+    "tier": 3,
+    "text": "What was the first thing you noticed?",
+    "learns": [],
+    "why_group": "why",
+    "source": "draft",
+    "kind": "typed"
+  },
+  {
+    "id": "r05",
+    "area": "why",
+    "order": 5,
+    "tier": 3,
+    "text": "Since you first noticed it, has it gotten better, stayed the same, or gotten worse?",
+    "learns": [],
+    "why_group": "why",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "better",
+      "same",
+      "worse"
+    ]
+  },
+  {
+    "id": "r09",
+    "area": "why",
+    "order": 9,
+    "tier": 3,
+    "text": "Did anyone require you to get this inspection?",
+    "learns": [],
+    "why_group": "why",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "r11",
+    "area": "why",
+    "order": 11,
+    "tier": 3,
+    "text": "Had anyone looked at this problem before, like another inspector, a contractor, or a test kit?",
+    "learns": [],
+    "why_group": "why",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "r12",
+    "area": "why",
+    "order": 12,
+    "tier": 3,
+    "text": "Did you try anything yourself first, like cleaning, bleach, a dehumidifier, or a fan? If yes, what?",
+    "learns": [],
+    "why_group": "why",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no"
+    ]
+  },
+  {
+    "id": "r13",
+    "area": "why",
+    "order": 13,
+    "tier": 3,
+    "text": "Did anyone tell you what they thought it was, like a neighbor, a contractor, or a plumber? What did they say?",
+    "learns": [],
+    "why_group": "why",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no"
+    ]
+  },
+  {
+    "id": "r18",
+    "area": "why",
+    "order": 17,
+    "tier": 3,
+    "text": "Is there anything about why you got this inspection that we haven't asked?",
+    "learns": [],
+    "why_group": "why",
+    "source": "draft",
+    "kind": "typed"
+  },
+  {
+    "id": "p02",
+    "area": "who",
+    "order": 2,
+    "tier": 3,
+    "text": "Was the person who came to your home the same one you booked with?",
+    "learns": [],
+    "why_group": "who",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "p03",
+    "area": "who",
+    "order": 3,
+    "tier": 3,
+    "text": "Did the inspector tell you about their training or license, or show you anything?",
+    "learns": [],
+    "why_group": "who",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "p09",
+    "area": "who",
+    "order": 9,
+    "tier": 1,
+    "text": "Did anyone ask the inspector to skip or stay out of any area?",
+    "learns": [],
+    "why_group": "who",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "p11",
+    "area": "who",
+    "order": 11,
+    "tier": 3,
+    "text": "Did the inspector talk with anyone else about your home, like an insurer or a contractor?",
+    "learns": [],
+    "why_group": "who",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "p12",
+    "area": "who",
+    "order": 12,
+    "tier": 3,
+    "text": "During the visit, did you feel free to ask questions?",
+    "learns": [],
+    "why_group": "who",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "mostly",
+      "no"
+    ]
+  },
+  {
+    "id": "p13",
+    "area": "who",
+    "order": 13,
+    "tier": 3,
+    "text": "Did the inspector seem to listen when you told them your concerns?",
+    "learns": [],
+    "why_group": "who",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "mostly",
+      "no"
+    ]
+  },
+  {
+    "id": "p14",
+    "area": "who",
+    "order": 14,
+    "tier": 3,
+    "text": "Did they arrive when they said and seem ready for the visit?",
+    "learns": [],
+    "why_group": "who",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "mostly",
+      "no"
+    ]
+  },
+  {
+    "id": "p16",
+    "area": "who",
+    "order": 16,
+    "tier": 3,
+    "text": "Did you talk with the inspector again after the visit?",
+    "learns": [],
+    "why_group": "who",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no"
+    ]
+  },
+  {
+    "id": "p17",
+    "area": "who",
+    "order": 17,
+    "tier": 2,
+    "text": "Did the inspector or their company offer to do repairs, cleanup, or testing themselves?",
+    "learns": [],
+    "why_group": "who",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "p18",
+    "area": "who",
+    "order": 18,
+    "tier": 3,
+    "text": "Is there anyone else involved that we haven't asked about?",
+    "learns": [],
+    "why_group": "who",
+    "source": "draft",
+    "kind": "typed"
+  },
+  {
+    "id": "m03",
+    "area": "done",
+    "order": 3,
+    "tier": 3,
+    "text": "Did they walk around the outside of the home?",
+    "learns": [],
+    "why_group": "done",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "m04",
+    "area": "done",
+    "order": 4,
+    "tier": 1,
+    "text": "Did you see them use a moisture meter, the kind that gets pressed against a wall or floor?",
+    "learns": [],
+    "why_group": "done",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "m05",
+    "area": "done",
+    "order": 5,
+    "tier": 3,
+    "text": "Did you see them use a camera that shows heat, called a thermal camera?",
+    "learns": [],
+    "why_group": "done",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "m06",
+    "area": "done",
+    "order": 6,
+    "tier": 3,
+    "text": "Did they use a small camera or scope to look inside walls or other closed spaces?",
+    "learns": [],
+    "why_group": "done",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "m07",
+    "area": "done",
+    "order": 7,
+    "tier": 3,
+    "text": "Did they open or look behind anything, like an access panel, a cabinet back, or a drywall hole?",
+    "learns": [],
+    "why_group": "done",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "m08",
+    "area": "done",
+    "order": 8,
+    "tier": 3,
+    "text": "Did they look at the air conditioner, the air handler, or the vents?",
+    "learns": [],
+    "why_group": "done",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "m09",
+    "area": "done",
+    "order": 9,
+    "tier": 2,
+    "text": "Did they take any samples, like an air sample, a swab, or a piece of tape lifted from a surface?",
+    "learns": [],
+    "why_group": "done",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "m10",
+    "area": "done",
+    "order": 10,
+    "tier": 3,
+    "text": "If they took samples, about how many, and where? A rough guess is fine.",
+    "learns": [],
+    "why_group": "done",
+    "source": "draft",
+    "kind": "typed"
+  },
+  {
+    "id": "m11",
+    "area": "done",
+    "order": 11,
+    "tier": 3,
+    "text": "Did they take an outdoor sample to compare with the indoor ones?",
+    "learns": [],
+    "why_group": "done",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "m12",
+    "area": "done",
+    "order": 12,
+    "tier": 3,
+    "text": "Did they take photos while they were there?",
+    "learns": [],
+    "why_group": "done",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "m13",
+    "area": "done",
+    "order": 13,
+    "tier": 3,
+    "text": "Did they write down or call out readings or measurements as they went?",
+    "learns": [],
+    "why_group": "done",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "m14",
+    "area": "done",
+    "order": 14,
+    "tier": 2,
+    "text": "Did they explain what they were doing as they went?",
+    "learns": [],
+    "why_group": "done",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "mostly",
+      "no"
+    ]
+  },
+  {
+    "id": "m15",
+    "area": "done",
+    "order": 15,
+    "tier": 2,
+    "text": "Did they try to find where the water was coming from?",
+    "learns": [],
+    "why_group": "done",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "m16",
+    "area": "done",
+    "order": 16,
+    "tier": 3,
+    "text": "What did they ask you during the visit? Any questions about the home's history, leaks, or repairs count.",
+    "learns": [],
+    "why_group": "done",
+    "source": "draft",
+    "kind": "typed"
+  },
+  {
+    "id": "m17",
+    "area": "done",
+    "order": 17,
+    "tier": 3,
+    "text": "Did they mention anything they couldn't do with the tools they had that day? What?",
+    "learns": [],
+    "why_group": "done",
+    "source": "draft",
+    "kind": "typed"
+  },
+  {
+    "id": "m18",
+    "area": "done",
+    "order": 18,
+    "tier": 3,
+    "text": "Was there anything you expected to see them do that they didn't?",
+    "learns": [],
+    "why_group": "done",
+    "source": "draft",
+    "kind": "typed"
+  },
+  {
+    "id": "c11",
+    "area": "building",
+    "order": 11,
+    "tier": 3,
+    "text": "Was there a known leak at the time, from a pipe, the roof, an appliance, or the air conditioner?",
+    "learns": [],
+    "why_group": "building",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "c12",
+    "area": "building",
+    "order": 12,
+    "tier": 3,
+    "text": "Was there a smell you could notice? If yes, where, and what was it like?",
+    "learns": [],
+    "why_group": "building",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no"
+    ]
+  },
+  {
+    "id": "c13",
+    "area": "building",
+    "order": 13,
+    "tier": 3,
+    "text": "Were there visible spots, stains, or fuzzy patches? If yes, where, and what did they look like?",
+    "learns": [],
+    "why_group": "building",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no"
+    ]
+  },
+  {
+    "id": "c18",
+    "area": "building",
+    "order": 18,
+    "tier": 3,
+    "text": "Is there anything else about the building or that day that we should know?",
+    "learns": [],
+    "why_group": "building",
+    "source": "draft",
+    "kind": "typed"
+  },
+  {
+    "id": "w02",
+    "area": "since",
+    "order": 2,
+    "tier": 3,
+    "text": "Did you get the report in a form you could easily read and keep?",
+    "learns": [],
+    "why_group": "since",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "mostly",
+      "no"
+    ]
+  },
+  {
+    "id": "w03",
+    "area": "since",
+    "order": 3,
+    "tier": 2,
+    "text": "Did you understand what the report was telling you?",
+    "learns": [],
+    "why_group": "since",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "mostly",
+      "no"
+    ]
+  },
+  {
+    "id": "w04",
+    "area": "since",
+    "order": 4,
+    "tier": 3,
+    "text": "Which parts were hard to follow, if any?",
+    "learns": [],
+    "why_group": "since",
+    "source": "draft",
+    "kind": "typed"
+  },
+  {
+    "id": "w05",
+    "area": "since",
+    "order": 5,
+    "tier": 2,
+    "text": "Did the report match what the inspector told you out loud?",
+    "learns": [],
+    "why_group": "since",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "mostly",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "w06",
+    "area": "since",
+    "order": 6,
+    "tier": 2,
+    "text": "Did the report match what you saw in the home yourself?",
+    "learns": [],
+    "why_group": "since",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "mostly",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "w07",
+    "area": "since",
+    "order": 7,
+    "tier": 3,
+    "text": "Was there something you asked about that the report didn't mention? What was it?",
+    "learns": [],
+    "why_group": "since",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no"
+    ]
+  },
+  {
+    "id": "w08",
+    "area": "since",
+    "order": 8,
+    "tier": 3,
+    "text": "Did you ask the inspector any follow-up questions after you got the report?",
+    "learns": [],
+    "why_group": "since",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no"
+    ]
+  },
+  {
+    "id": "w09",
+    "area": "since",
+    "order": 9,
+    "tier": 3,
+    "text": "Did you get clear answers to those questions?",
+    "learns": [],
+    "why_group": "since",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "mostly",
+      "no",
+      "not applicable"
+    ]
+  },
+  {
+    "id": "w12",
+    "area": "since",
+    "order": 12,
+    "tier": 3,
+    "text": "Has anyone else looked at the home since, like another inspector, a contractor, or an insurer?",
+    "learns": [],
+    "why_group": "since",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no"
+    ]
+  },
+  {
+    "id": "w13",
+    "area": "since",
+    "order": 13,
+    "tier": 3,
+    "text": "Did anyone tell you something different from what the report says?",
+    "learns": [],
+    "why_group": "since",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "yes",
+      "no",
+      "not sure"
+    ]
+  },
+  {
+    "id": "w15",
+    "area": "since",
+    "order": 15,
+    "tier": 3,
+    "text": "What would you still like to know?",
+    "learns": [],
+    "why_group": "since",
+    "source": "draft",
+    "kind": "typed"
+  },
+  {
+    "id": "w18",
+    "area": "since",
+    "order": 18,
+    "tier": 1,
+    "text": "Is there anything else you'd like us to know, or anything you'd tell the next homeowner?",
+    "learns": [],
+    "why_group": "since",
+    "source": "draft",
+    "kind": "typed"
+  },
+  {
+    "id": "w19",
+    "area": "since",
+    "order": 19,
+    "tier": 0,
+    "text": "Thank you for telling me all of this. It helps me see the whole picture. Your marked-up report and your list of questions are ready.",
+    "learns": [],
+    "why_group": "since",
+    "source": "draft",
+    "kind": "tap",
+    "options": [
+      "OK"
+    ]
+  }
+]
