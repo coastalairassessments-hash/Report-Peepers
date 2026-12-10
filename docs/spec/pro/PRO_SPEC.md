@@ -68,3 +68,9 @@ Method: the AI proposes what the draft says; plain code decides the status and b
 4. Design pass for the 8 screens.
 5. Johnathan after IIQ alpha: wire storage, the reviewer queue, payments, the daily sweep.
 6. Trial with 3 to 5 inspectors (Cory's contacts), synthetic or consented reports only, to measure cost per credit.
+
+## 11. Reconciled with earlier records (E56, proposed)
+- ADR-001 (accepted 2026-11-03): same credits model and pre-issue check. Pro waits until the homeowner product is proven.
+- SUBSCRIPTION_SIDE (decided 2026-11-04): same price schedule for all, volume discounts, no grading. Added by E56: a private history of the inspector's own recurring gap types (off until attorney L19), a cheaper step-down plan (price open), and recurring gaps feeding template fixes on the IndoorIQ side from anonymous counts only. Pro never names or promotes any tool.
+- Marketing line "built to become unnecessary": attorney first.
+

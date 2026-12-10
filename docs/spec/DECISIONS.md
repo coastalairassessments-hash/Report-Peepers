@@ -259,3 +259,14 @@ Cory asked for something that lets the client ask the inspector about credential
 Rules: Lou only asks the inspector through the client; it never judges the answers, never asks the homeowner for medical records or health details, and stores nothing medical (consistent with E54 and E25). These reword and replace the existing license/training question in `docs/lou_questions/4 Who was involved.md` and the conclusion-support question, so the pool does not carry duplicates. Wording is for attorney review with the other client-facing text.
 Health statements in the report (Cory, 2026-12-09, "I'll follow your advice"): when a report itself makes a health statement (for example that the conditions will make someone sick), Lou does not agree, disagree or interpret it (E54, C01). It shows what the report says and adds one neutral question for the client to ask the inspector: "What is this health statement based on, and are you qualified to make it?" plus the fixed line "Health questions are for a doctor." No scoring, no verdict, and no health detail asked of or stored about the homeowner.
 
+## E56. Pro reconciled with ADR-001 and SUBSCRIPTION_SIDE (PROPOSED, awaiting Cory, 2026-12-09)
+Pro (E46 to E52) agrees with ADR-001 (credits, pre-issue check, no scoring) and SUBSCRIPTION_SIDE (decided 2026-11-04). These rules fold the rest in:
+1. Sequencing (ADR-001): Pro is a proposal only. No Pro build or payment work starts until the homeowner product is proven. The Pro code already written stays on the branch as a spec, not a launch.
+2. Same price schedule for everyone; more credits cost less per credit, whatever the results. The packs (E49) already do this. No price ever changes because of what a check found.
+3. Private mirror: each inspector may see only their own history of recurring gap types. Never shared, no thresholds, never linked to price or access. OFF until the attorney answers L19 (is it scoring or reputation data, retention, access). The firewall (E50) stands.
+4. Graduation: an inspector may step down to a cheaper "check before you send" plan with no penalty. The price is an open number, not set here.
+5. Recurring gaps may become template fixes, for example fields in the IndoorIQ report builder, decided on the IndoorIQ side from anonymous category counts only (E26). Pro itself never names or promotes IndoorIQ or any tool (E51), and no inspector data is used for this without the attorney's agreement and disclosure (ADR-001, MASTER_SPEC section 25).
+6. Conflict of interest (ADR-001): a Pro account never sees any homeowner review, so a subscriber cannot read or react to a review of their own report or a competitor's (E50, E51).
+7. Marketing line "built to become unnecessary": allowed only after the attorney approves the wording (L19).
+Refund and fee wording stays with G05.
+

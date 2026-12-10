@@ -25,3 +25,6 @@ Homeowners come first. Pros will adopt after their own reports have been reviewe
 
 ## Consequences
 Payment build stays deferred. No code depends on a price.
+
+## Update 2026-12-09
+A full Pro proposal now exists in docs/spec/pro/ (decisions E46 to E52, reconciled in E56). It matches this ADR: credits, pre-issue check, no scoring. It stays a proposal until the homeowner product is proven.
