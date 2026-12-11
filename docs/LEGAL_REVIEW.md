@@ -15,7 +15,7 @@ Status key: open / with attorney / answered (add the answer and date).
 | L06 | Retention and deletion terms (90 days, backups 35 days) and what we disclose | Privacy promises must match what systems really do | Spec section 22 | open |
 | L07 | Refunds, turnaround, and included follow-up round in purchase terms | Consumer protection rules | Spec G05 | open |
 | L08 | Who may buy (minors) and which states we accept | Capacity to contract; state rules differ | Spec section 29 | open |
-| L09 | IndoorIQ receives trend data only (what common flaws appear), never documents or names. Cory: CAA has no conflicts. | Confirm trend-only sharing needs no extra disclosure | ADR-002 | open |
+| L09 | IndoorIQ receives trend data only (what common flaws appear), never documents or names. | Confirm trend-only sharing needs no extra disclosure | ADR-002 | open |
 | L10 | Pro tier: conflict when a subscriber is the author or a competitor of the reviewed inspector | Fairness and independence | ADR-001 | open |
 | L11 | Insurance (professional liability / E&O) for this service | Insurer must assess the operation | Spec section 29 | open |
 | L12 | Disclaimer wording: "not a licensed assessor", "environmental completion is not individual health safety" | Avoid implied professional opinion or health advice | Spec sections 5, 12.3 | open |
@@ -31,7 +31,7 @@ Status key: open / with attorney / answered (add the answer and date).
 - L20: The inspection checklist is written in our own words and names ASTM D7338 only as a possible reference. Confirm that naming it, and mirroring its topics in our own words, is acceptable without a license.
 
 - L21 (2026-11-05): Release with no human review (ADR-006): effect on exposure, disclaimers, insurance.
-- L22: "Independent second opinion" claim versus ArcSys/IndoorIQ and CAA relationships; required disclosure.
+- L22: "Independent second opinion" claim versus the ArcSys/IndoorIQ relationship; required disclosure.
 - L23: Enforceable consumer limitation of liability, no-reliance, arbitration, venue, governing law.
 - L24: Client background notes that mention health: collect at all? handling and retention.
 - L25: Remedy promised for software error (correction or refund) and its trigger.

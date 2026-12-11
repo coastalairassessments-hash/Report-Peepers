@@ -1,0 +1,17 @@
+{
+  "_status": "PROPOSED (E46 to E52), awaiting Cory's approval. Numbers marked placeholder are not decided.",
+  "monthly_price_cents": 1500,
+  "included_credits_per_month": 4,
+  "plan_credit_valid_days": 62,
+  "pages_per_credit": 50,
+  "pack_options": [
+    { "credits": 10, "price_cents": 2500 },
+    { "credits": 30, "price_cents": 6000 }
+  ],
+  "purchased_credit_valid_days": 365,
+  "daily_credit_cap": 10,
+  "past_due_grace_days": 7,
+  "min_margin_multiple": 2,
+  "measured_cost_per_credit_cents": null,
+  "_placeholders": "included_credits_per_month, pages_per_credit, pack_options, min_margin_multiple and measured_cost_per_credit_cents are placeholders. Purchases stay off until a real cost per credit is measured in the trial (see purchasesEnabled)."
+}

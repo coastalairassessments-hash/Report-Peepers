@@ -18,3 +18,6 @@ Subscribers are inspectors who send their own reports for review before deliveri
 - Independence: we review homeowners' reports and also sell to inspectors. Does a subscriber relationship need disclosure on reviews of that inspector's reports?
 - Does a private per-inspector history count as scoring or reputation data? Retention and access.
 - Wording of the "becomes unnecessary" claim in marketing.
+
+## Update 2026-12-09
+This idea is now written up as the Pro proposal in docs/spec/pro/ (E46 to E52). E56 folds in the private mirror, the step-down plan and the template-fix link. Still parked until the homeowner product is proven.

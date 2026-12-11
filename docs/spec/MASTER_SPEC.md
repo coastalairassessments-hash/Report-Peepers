@@ -222,7 +222,7 @@ When evidence is missing, state that the submitted documentation does not establ
 
 Consider structural surfaces, HVAC components, and contents separately. Ask what supports whole-unit treatment, disposal of contents, air-scrubber duration, chemical application, or assumed impact in other rooms. A common HVAC connection may warrant inspection without establishing contamination of every component.
 
-Assess whether proposed completion criteria address source correction, physical cleanliness, drying where relevant, and the stated work scope. Environmental verification is not a promise of individual health safety. Avoid universal numeric PRV criteria borrowed from CAA preferences or other projects. Standalone PRV review remains deferred until validated.
+Assess whether proposed completion criteria address source correction, physical cleanliness, drying where relevant, and the stated work scope. Environmental verification is not a promise of individual health safety. Avoid universal numeric PRV criteria borrowed from other projects. Standalone PRV review remains deferred until validated.
 
 ## 13 Finding types and defensible language
 
@@ -376,7 +376,7 @@ The companion evaluation_cases.json contains seed scenarios with expected and pr
 
 Assign product ownership to Cory, an accountable scientific lead to be appointed, engineering ownership to the implementation team, and rights/privacy/legal review to appropriately qualified advisers. Named people from other projects, including Dave or Jonathan, have not accepted roles on this project through this conversation.
 
-The scientific lead approves rule packs, reference mappings, findings language, edge-case decisions, and release thresholds. Reviewers disclose relevant conflicts and use the same criteria for reports regardless of author or software origin. Mask inspector identity during initial technical review where practical, while preserving necessary scope, qualifications, and contextual evidence. Any later connection with IndoorIQ or CAA requires conflict disclosure and the same external-report criteria; no integration is authorized in version 0.1.
+The scientific lead approves rule packs, reference mappings, findings language, edge-case decisions, and release thresholds. Reviewers disclose relevant conflicts and use the same criteria for reports regardless of author or software origin. Mask inspector identity during initial technical review where practical, while preserving necessary scope, qualifications, and contextual evidence. Any later connection with IndoorIQ requires conflict disclosure and the same external-report criteria; no integration is authorized in version 0.1.
 
 If a material misleading finding is discovered, pause the affected rule pack or output type, assess affected releases, correct them through versioned notices, document the cause, and run regression cases before restoration. Do not silently replace previously delivered text. A technical outage, extraction defect, scientific disagreement, privacy incident, and rights revocation require distinct response paths. Maintain a way for customers to submit corrections without requiring another purchase.
 

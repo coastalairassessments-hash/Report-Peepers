@@ -163,7 +163,7 @@ Were there other things you hoped the inspection would answer that you didn't ge
 - Your call: 
 - Your rewording / note: 
 
-## 17. (r17)
+## 17. (r17) CUT 2026-12-09 (E54: Lou does not address health)
 Has anyone at home felt differently, uncomfortable or unwell, since this started? You can skip this one, and no details are needed.
 
 - Type: optional, can skip

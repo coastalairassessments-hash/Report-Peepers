@@ -1,0 +1,876 @@
+[
+ {
+  "id": "s01",
+  "description": "Clean report, no gaps",
+  "report": {
+   "gaps": [],
+   "facts": {
+    "states_credentials": true,
+    "states_basis": true,
+    "mentions_medical": false,
+    "health_statements": []
+   }
+  },
+  "time_choice": "quick",
+  "answers": [
+   [
+    "r05",
+    [
+     "same"
+    ]
+   ]
+  ],
+  "confirm_all": true,
+  "end": "delivered"
+ },
+ {
+  "id": "s02",
+  "description": "Two gaps, quick, credentials missing",
+  "report": {
+   "gaps": [
+    {
+     "id": "attic_readings",
+     "text": "Why were no attic moisture readings recorded?",
+     "why": "The report lists readings for two rooms only.",
+     "tags": [
+      "tools_used"
+     ],
+     "importance": 9
+    },
+    {
+     "id": "unreached",
+     "text": "Which areas could not be reached, and why?",
+     "why": "The report does not say.",
+     "tags": [
+      "access_limits"
+     ],
+     "importance": 8
+    }
+   ],
+   "facts": {
+    "states_credentials": false,
+    "states_basis": true,
+    "mentions_medical": false,
+    "health_statements": []
+   }
+  },
+  "time_choice": "quick",
+  "answers": [
+   [
+    "r05",
+    [
+     "worse"
+    ]
+   ],
+   [
+    "r07",
+    [
+     "I own it"
+    ]
+   ]
+  ],
+  "confirm_all": true,
+  "end": "delivered"
+ },
+ {
+  "id": "s03",
+  "description": "Five gaps, ten minutes",
+  "report": {
+   "gaps": [
+    {
+     "id": "attic_readings",
+     "text": "Why were no attic moisture readings recorded?",
+     "why": "The report lists readings for two rooms only.",
+     "tags": [
+      "tools_used"
+     ],
+     "importance": 9
+    },
+    {
+     "id": "unreached",
+     "text": "Which areas could not be reached, and why?",
+     "why": "The report does not say.",
+     "tags": [
+      "access_limits"
+     ],
+     "importance": 8
+    },
+    {
+     "id": "outdoor_sample",
+     "text": "Was an outdoor sample taken to compare with the indoor ones?",
+     "why": "Indoor samples appear without a comparison.",
+     "tags": [
+      "sampling"
+     ],
+     "importance": 7
+    },
+    {
+     "id": "sample_count",
+     "text": "How many samples were taken, and where?",
+     "why": "Sample locations are not listed.",
+     "tags": [
+      "sampling"
+     ],
+     "importance": 6
+    },
+    {
+     "id": "lab_named",
+     "text": "Which lab analyzed the samples?",
+     "why": "No lab is named.",
+     "tags": [
+      "sampling"
+     ],
+     "importance": 6
+    }
+   ],
+   "facts": {
+    "states_credentials": true,
+    "states_basis": true,
+    "mentions_medical": false,
+    "health_statements": []
+   }
+  },
+  "time_choice": "ten",
+  "answers": [
+   [
+    "r01",
+    [
+     "A smell",
+     "A leak"
+    ]
+   ],
+   [
+    "r05",
+    [
+     "better"
+    ]
+   ],
+   [
+    "m04",
+    [
+     "yes"
+    ]
+   ]
+  ],
+  "confirm_all": true,
+  "end": "delivered"
+ },
+ {
+  "id": "s04",
+  "description": "Twelve gaps, take your time, cap check",
+  "report": {
+   "gaps": [
+    {
+     "id": "attic_readings",
+     "text": "Why were no attic moisture readings recorded?",
+     "why": "The report lists readings for two rooms only.",
+     "tags": [
+      "tools_used"
+     ],
+     "importance": 9
+    },
+    {
+     "id": "unreached",
+     "text": "Which areas could not be reached, and why?",
+     "why": "The report does not say.",
+     "tags": [
+      "access_limits"
+     ],
+     "importance": 8
+    },
+    {
+     "id": "outdoor_sample",
+     "text": "Was an outdoor sample taken to compare with the indoor ones?",
+     "why": "Indoor samples appear without a comparison.",
+     "tags": [
+      "sampling"
+     ],
+     "importance": 7
+    },
+    {
+     "id": "sample_count",
+     "text": "How many samples were taken, and where?",
+     "why": "Sample locations are not listed.",
+     "tags": [
+      "sampling"
+     ],
+     "importance": 6
+    },
+    {
+     "id": "lab_named",
+     "text": "Which lab analyzed the samples?",
+     "why": "No lab is named.",
+     "tags": [
+      "sampling"
+     ],
+     "importance": 6
+    },
+    {
+     "id": "photos",
+     "text": "Can you share the photos taken during the visit?",
+     "why": "The report mentions photos but includes none.",
+     "tags": [
+      "documentation"
+     ],
+     "importance": 5
+    },
+    {
+     "id": "thermal",
+     "text": "Was a thermal camera used, and what did it show?",
+     "why": "A thermal camera is listed with no results.",
+     "tags": [
+      "tools_used"
+     ],
+     "importance": 5
+    },
+    {
+     "id": "source",
+     "text": "Did you look for where the water was coming from?",
+     "why": "A moisture finding appears with no source.",
+     "tags": [
+      "source_search"
+     ],
+     "importance": 7
+    },
+    {
+     "id": "scope_limits",
+     "text": "What was not part of this inspection?",
+     "why": "No limits are stated.",
+     "tags": [
+      "scope_limits"
+     ],
+     "importance": 8
+    },
+    {
+     "id": "next_steps",
+     "text": "What do you suggest happens next?",
+     "why": "The report ends without next steps.",
+     "tags": [
+      "next_steps"
+     ],
+     "importance": 6
+    },
+    {
+     "id": "weather",
+     "text": "What was the weather on the day, and could it affect the readings?",
+     "why": "Conditions are not recorded.",
+     "tags": [
+      "conditions"
+     ],
+     "importance": 4
+    },
+    {
+     "id": "hvac",
+     "text": "Did you look at the air handler or vents?",
+     "why": "The air system is not mentioned.",
+     "tags": [
+      "areas_checked"
+     ],
+     "importance": 5
+    }
+   ],
+   "facts": {
+    "states_credentials": false,
+    "states_basis": false,
+    "mentions_medical": false,
+    "health_statements": []
+   }
+  },
+  "time_choice": "take_your_time",
+  "answers": [
+   [
+    "a01",
+    [
+     "yes"
+    ]
+   ],
+   [
+    "a04",
+    [
+     "Attic and crawlspace, I think."
+    ]
+   ],
+   [
+    "r05",
+    [
+     "worse"
+    ]
+   ],
+   [
+    "c03",
+    [
+     "A leak",
+     "A storm"
+    ]
+   ]
+  ],
+  "confirm_all": true,
+  "end": "delivered"
+ },
+ {
+  "id": "s05",
+  "description": "All fourteen gaps, many-gaps pause fires",
+  "report": {
+   "gaps": [
+    {
+     "id": "attic_readings",
+     "text": "Why were no attic moisture readings recorded?",
+     "why": "The report lists readings for two rooms only.",
+     "tags": [
+      "tools_used"
+     ],
+     "importance": 9
+    },
+    {
+     "id": "unreached",
+     "text": "Which areas could not be reached, and why?",
+     "why": "The report does not say.",
+     "tags": [
+      "access_limits"
+     ],
+     "importance": 8
+    },
+    {
+     "id": "outdoor_sample",
+     "text": "Was an outdoor sample taken to compare with the indoor ones?",
+     "why": "Indoor samples appear without a comparison.",
+     "tags": [
+      "sampling"
+     ],
+     "importance": 7
+    },
+    {
+     "id": "sample_count",
+     "text": "How many samples were taken, and where?",
+     "why": "Sample locations are not listed.",
+     "tags": [
+      "sampling"
+     ],
+     "importance": 6
+    },
+    {
+     "id": "lab_named",
+     "text": "Which lab analyzed the samples?",
+     "why": "No lab is named.",
+     "tags": [
+      "sampling"
+     ],
+     "importance": 6
+    },
+    {
+     "id": "photos",
+     "text": "Can you share the photos taken during the visit?",
+     "why": "The report mentions photos but includes none.",
+     "tags": [
+      "documentation"
+     ],
+     "importance": 5
+    },
+    {
+     "id": "thermal",
+     "text": "Was a thermal camera used, and what did it show?",
+     "why": "A thermal camera is listed with no results.",
+     "tags": [
+      "tools_used"
+     ],
+     "importance": 5
+    },
+    {
+     "id": "source",
+     "text": "Did you look for where the water was coming from?",
+     "why": "A moisture finding appears with no source.",
+     "tags": [
+      "source_search"
+     ],
+     "importance": 7
+    },
+    {
+     "id": "scope_limits",
+     "text": "What was not part of this inspection?",
+     "why": "No limits are stated.",
+     "tags": [
+      "scope_limits"
+     ],
+     "importance": 8
+    },
+    {
+     "id": "next_steps",
+     "text": "What do you suggest happens next?",
+     "why": "The report ends without next steps.",
+     "tags": [
+      "next_steps"
+     ],
+     "importance": 6
+    },
+    {
+     "id": "weather",
+     "text": "What was the weather on the day, and could it affect the readings?",
+     "why": "Conditions are not recorded.",
+     "tags": [
+      "conditions"
+     ],
+     "importance": 4
+    },
+    {
+     "id": "hvac",
+     "text": "Did you look at the air handler or vents?",
+     "why": "The air system is not mentioned.",
+     "tags": [
+      "areas_checked"
+     ],
+     "importance": 5
+    },
+    {
+     "id": "crawl",
+     "text": "Was the crawlspace entered?",
+     "why": "The crawlspace is listed without notes.",
+     "tags": [
+      "areas_checked"
+     ],
+     "importance": 5
+    },
+    {
+     "id": "readings_units",
+     "text": "What units are the readings in?",
+     "why": "Readings appear without units.",
+     "tags": [
+      "documentation"
+     ],
+     "importance": 3
+    }
+   ],
+   "facts": {
+    "states_credentials": false,
+    "states_basis": false,
+    "mentions_medical": false,
+    "health_statements": []
+   }
+  },
+  "time_choice": "take_your_time",
+  "answers": [
+   [
+    "r05",
+    [
+     "same"
+    ]
+   ]
+  ],
+  "confirm_all": true,
+  "end": "delivered"
+ },
+ {
+  "id": "s06",
+  "description": "Report mentions medical information",
+  "report": {
+   "gaps": [
+    {
+     "id": "attic_readings",
+     "text": "Why were no attic moisture readings recorded?",
+     "why": "The report lists readings for two rooms only.",
+     "tags": [
+      "tools_used"
+     ],
+     "importance": 9
+    },
+    {
+     "id": "unreached",
+     "text": "Which areas could not be reached, and why?",
+     "why": "The report does not say.",
+     "tags": [
+      "access_limits"
+     ],
+     "importance": 8
+    },
+    {
+     "id": "outdoor_sample",
+     "text": "Was an outdoor sample taken to compare with the indoor ones?",
+     "why": "Indoor samples appear without a comparison.",
+     "tags": [
+      "sampling"
+     ],
+     "importance": 7
+    }
+   ],
+   "facts": {
+    "states_credentials": true,
+    "states_basis": true,
+    "mentions_medical": true,
+    "health_statements": []
+   }
+  },
+  "time_choice": "ten",
+  "answers": [
+   [
+    "r05",
+    [
+     "worse"
+    ]
+   ]
+  ],
+  "confirm_all": true,
+  "end": "delivered"
+ },
+ {
+  "id": "s07",
+  "description": "Report makes a health statement",
+  "report": {
+   "gaps": [
+    {
+     "id": "attic_readings",
+     "text": "Why were no attic moisture readings recorded?",
+     "why": "The report lists readings for two rooms only.",
+     "tags": [
+      "tools_used"
+     ],
+     "importance": 9
+    },
+    {
+     "id": "unreached",
+     "text": "Which areas could not be reached, and why?",
+     "why": "The report does not say.",
+     "tags": [
+      "access_limits"
+     ],
+     "importance": 8
+    },
+    {
+     "id": "outdoor_sample",
+     "text": "Was an outdoor sample taken to compare with the indoor ones?",
+     "why": "Indoor samples appear without a comparison.",
+     "tags": [
+      "sampling"
+     ],
+     "importance": 7
+    }
+   ],
+   "facts": {
+    "states_credentials": true,
+    "states_basis": true,
+    "mentions_medical": false,
+    "health_statements": [
+     "The mold in the bedroom is making your family sick."
+    ]
+   }
+  },
+  "time_choice": "ten",
+  "answers": [
+   [
+    "r05",
+    [
+     "worse"
+    ]
+   ]
+  ],
+  "confirm_all": true,
+  "end": "delivered"
+ },
+ {
+  "id": "s08",
+  "description": "Report with medical info and health statement, nothing stated about credentials",
+  "report": {
+   "gaps": [
+    {
+     "id": "attic_readings",
+     "text": "Why were no attic moisture readings recorded?",
+     "why": "The report lists readings for two rooms only.",
+     "tags": [
+      "tools_used"
+     ],
+     "importance": 9
+    },
+    {
+     "id": "unreached",
+     "text": "Which areas could not be reached, and why?",
+     "why": "The report does not say.",
+     "tags": [
+      "access_limits"
+     ],
+     "importance": 8
+    },
+    {
+     "id": "outdoor_sample",
+     "text": "Was an outdoor sample taken to compare with the indoor ones?",
+     "why": "Indoor samples appear without a comparison.",
+     "tags": [
+      "sampling"
+     ],
+     "importance": 7
+    },
+    {
+     "id": "sample_count",
+     "text": "How many samples were taken, and where?",
+     "why": "Sample locations are not listed.",
+     "tags": [
+      "sampling"
+     ],
+     "importance": 6
+    },
+    {
+     "id": "lab_named",
+     "text": "Which lab analyzed the samples?",
+     "why": "No lab is named.",
+     "tags": [
+      "sampling"
+     ],
+     "importance": 6
+    },
+    {
+     "id": "photos",
+     "text": "Can you share the photos taken during the visit?",
+     "why": "The report mentions photos but includes none.",
+     "tags": [
+      "documentation"
+     ],
+     "importance": 5
+    }
+   ],
+   "facts": {
+    "states_credentials": false,
+    "states_basis": false,
+    "mentions_medical": true,
+    "health_statements": [
+     "Spores at this level can cause illness."
+    ]
+   }
+  },
+  "time_choice": "take_your_time",
+  "answers": [
+   [
+    "r05",
+    [
+     "better"
+    ]
+   ]
+  ],
+  "confirm_all": true,
+  "end": "delivered"
+ },
+ {
+  "id": "s09",
+  "description": "Buying a home, short on time",
+  "report": {
+   "gaps": [
+    {
+     "id": "attic_readings",
+     "text": "Why were no attic moisture readings recorded?",
+     "why": "The report lists readings for two rooms only.",
+     "tags": [
+      "tools_used"
+     ],
+     "importance": 9
+    },
+    {
+     "id": "unreached",
+     "text": "Which areas could not be reached, and why?",
+     "why": "The report does not say.",
+     "tags": [
+      "access_limits"
+     ],
+     "importance": 8
+    },
+    {
+     "id": "outdoor_sample",
+     "text": "Was an outdoor sample taken to compare with the indoor ones?",
+     "why": "Indoor samples appear without a comparison.",
+     "tags": [
+      "sampling"
+     ],
+     "importance": 7
+    },
+    {
+     "id": "sample_count",
+     "text": "How many samples were taken, and where?",
+     "why": "Sample locations are not listed.",
+     "tags": [
+      "sampling"
+     ],
+     "importance": 6
+    }
+   ],
+   "facts": {
+    "states_credentials": true,
+    "states_basis": true,
+    "mentions_medical": false,
+    "health_statements": []
+   }
+  },
+  "time_choice": "quick",
+  "answers": [
+   [
+    "r01",
+    [
+     "Buying"
+    ]
+   ]
+  ],
+  "confirm_all": true,
+  "end": "delivered"
+ },
+ {
+  "id": "s10",
+  "description": "Leaves early after two answers, goes quiet",
+  "report": {
+   "gaps": [
+    {
+     "id": "attic_readings",
+     "text": "Why were no attic moisture readings recorded?",
+     "why": "The report lists readings for two rooms only.",
+     "tags": [
+      "tools_used"
+     ],
+     "importance": 9
+    },
+    {
+     "id": "unreached",
+     "text": "Which areas could not be reached, and why?",
+     "why": "The report does not say.",
+     "tags": [
+      "access_limits"
+     ],
+     "importance": 8
+    },
+    {
+     "id": "outdoor_sample",
+     "text": "Was an outdoor sample taken to compare with the indoor ones?",
+     "why": "Indoor samples appear without a comparison.",
+     "tags": [
+      "sampling"
+     ],
+     "importance": 7
+    },
+    {
+     "id": "sample_count",
+     "text": "How many samples were taken, and where?",
+     "why": "Sample locations are not listed.",
+     "tags": [
+      "sampling"
+     ],
+     "importance": 6
+    }
+   ],
+   "facts": {
+    "states_credentials": true,
+    "states_basis": true,
+    "mentions_medical": false,
+    "health_statements": []
+   }
+  },
+  "time_choice": "quick",
+  "answers": [
+   [
+    "r05",
+    [
+     "same"
+    ]
+   ]
+  ],
+  "confirm_all": true,
+  "end": "limited_delivered"
+ },
+ {
+  "id": "s11",
+  "description": "Leaves early, returns, finishes",
+  "report": {
+   "gaps": [
+    {
+     "id": "attic_readings",
+     "text": "Why were no attic moisture readings recorded?",
+     "why": "The report lists readings for two rooms only.",
+     "tags": [
+      "tools_used"
+     ],
+     "importance": 9
+    },
+    {
+     "id": "unreached",
+     "text": "Which areas could not be reached, and why?",
+     "why": "The report does not say.",
+     "tags": [
+      "access_limits"
+     ],
+     "importance": 8
+    },
+    {
+     "id": "outdoor_sample",
+     "text": "Was an outdoor sample taken to compare with the indoor ones?",
+     "why": "Indoor samples appear without a comparison.",
+     "tags": [
+      "sampling"
+     ],
+     "importance": 7
+    },
+    {
+     "id": "sample_count",
+     "text": "How many samples were taken, and where?",
+     "why": "Sample locations are not listed.",
+     "tags": [
+      "sampling"
+     ],
+     "importance": 6
+    }
+   ],
+   "facts": {
+    "states_credentials": true,
+    "states_basis": true,
+    "mentions_medical": false,
+    "health_statements": []
+   }
+  },
+  "time_choice": "ten",
+  "answers": [
+   [
+    "r05",
+    [
+     "same"
+    ]
+   ]
+  ],
+  "confirm_all": true,
+  "end": "delivered_after_return"
+ },
+ {
+  "id": "s12",
+  "description": "Unsure and worried mood, no answers beyond time",
+  "report": {
+   "gaps": [
+    {
+     "id": "attic_readings",
+     "text": "Why were no attic moisture readings recorded?",
+     "why": "The report lists readings for two rooms only.",
+     "tags": [
+      "tools_used"
+     ],
+     "importance": 9
+    },
+    {
+     "id": "unreached",
+     "text": "Which areas could not be reached, and why?",
+     "why": "The report does not say.",
+     "tags": [
+      "access_limits"
+     ],
+     "importance": 8
+    },
+    {
+     "id": "outdoor_sample",
+     "text": "Was an outdoor sample taken to compare with the indoor ones?",
+     "why": "Indoor samples appear without a comparison.",
+     "tags": [
+      "sampling"
+     ],
+     "importance": 7
+    }
+   ],
+   "facts": {
+    "states_credentials": true,
+    "states_basis": true,
+    "mentions_medical": false,
+    "health_statements": []
+   }
+  },
+  "time_choice": "quick",
+  "answers": [],
+  "confirm_all": true,
+  "end": "delivered"
+ }
+]

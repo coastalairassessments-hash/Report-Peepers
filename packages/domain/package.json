@@ -5,18 +5,24 @@
   "type": "module",
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "demo:lou": "tsx demo/lou-demo.ts",
+    "demo:server": "tsx demo/server.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
+    "@types/pg": "^8.23.1",
     "fast-check": "^4.10.2",
     "pdf-lib": "^1.17.1",
+    "pg-mem": "^3.0.14",
+    "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vitest": "^5.1.0"
   },
   "dependencies": {
     "@report-peepers/contracts": "*",
     "ajv": "^8.20.0",
-    "pdfjs-dist": "^6.5.438"
+    "pdfjs-dist": "^6.5.438",
+    "pg": "^8.23.1"
   }
 }

@@ -1,6 +1,13 @@
-# Cory's list (as of 2026-11-07)
+# Cory's list (as of 2026-12-09)
 
 Only things that need your hand, judgment or license. Everything else is built.
+
+## Added 2026-12-09 (branch pro-inspector-companion-proposal)
+18. Read the homeowner build specs (`docs/spec/build/`) and the click-through design; merge the branch to main when happy.
+19. Approve or edit proposed decisions E46 to E52 and E56 (Pro). Recommend E50 and E51 first.
+20. Move the repo and vault from this working space to the ArcSys GitHub account (your sign-in needed). Separation steps in E53.
+21. Attorney: add Pro items, health wording (E54, E55), fee and refund wording (G05), retention terms.
+22. Approve or edit the drafts: terms 2 to 7 (`docs/lou_terms.md`), emails (`docs/lou_emails.md`), warm lines (`docs/lou_warm_lines.md`). Confirm the complexity threshold start value of 8. Give the help contact address (a Looky Lou address, not another business) and pick the reply time (I recommend within 1 business day).
 
 ## Vault (private repo: report-peepers-vault)
 1. Rights decisions: fill the last column of `records/RIGHTS_WORKLIST.csv` (cleared / cite_only / do_not_use). Start with the 13 likely-protected sources at the top.
@@ -40,3 +47,5 @@ Then: your final finishing pass, and share with Johnathan.
 
 - Decide whether Lou's conversation answers should show anywhere in the review or PDF (today they do not). (E25)
 - Attorney: E26 anonymous counts wording, checkbox or not, and industry-wide-only reporting.
+23. Approve or edit the draft answer options for 43 tap questions (`data/rules/lou_pool_options.json`). The other two (a02 promises, m01 skipped rooms) take their choices from the case. The "what we learn" tags are still empty and need filling before counts work.
+24. Answer the 15 questions in `docs/QUESTIONS_FOR_CORY.md` (each has my recommended answer; "yes to all" works).

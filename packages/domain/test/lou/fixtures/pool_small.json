@@ -1,0 +1,8 @@
+[
+  { "id": "s00a", "area": "start", "order": 0, "tier": 0, "kind": "tap", "text": "Hi, I'm Lou. Ready to start?", "options": ["Yes"], "learns": [], "why_group": "start", "source": "draft" },
+  { "id": "a01", "area": "agreed", "order": 1, "tier": 1, "kind": "tap", "text": "Did you agree on what would be looked at?", "options": ["Yes", "No", "Not sure"], "opens": ["a01a"], "learns": ["scope:agreed"], "why_group": "agreed", "source": "ask" },
+  { "id": "a01a", "area": "agreed", "order": 2, "tier": 1, "kind": "typed", "text": "What was agreed?", "learns": [], "why_group": "agreed", "source": "ask" },
+  { "id": "w05", "area": "building", "order": 5, "tier": 2, "kind": "tap", "text": "Was there a leak or wet spot?", "options": ["Yes", "No"], "learns": ["conditions:water_seen"], "why_group": "conditions", "source": "ask" },
+  { "id": "d03", "area": "done", "order": 3, "tier": 3, "kind": "typed", "text": "Anything else about what was done?", "learns": [], "why_group": "done", "source": "ask" },
+  { "id": "x07", "area": "since", "order": 7, "tier": 3, "kind": "tap", "text": "Have you talked with the inspector since?", "options": ["Yes", "No"], "learns": ["followup:talked"], "why_group": "since", "source": "ask" }
+]

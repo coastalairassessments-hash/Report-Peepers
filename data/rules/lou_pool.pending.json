@@ -1,0 +1,18 @@
+[
+  {
+    "id": "a02",
+    "area": "agreed",
+    "type": "tap all that fit",
+    "tier": 1,
+    "text": "What did they tell you? Tap everything that fits.",
+    "reason": "choices come from the case, not a fixed list"
+  },
+  {
+    "id": "m01",
+    "area": "done",
+    "type": "tap all that were not looked at",
+    "tier": 1,
+    "text": "Which rooms did the inspector NOT go into or look at closely? Tap any, or none.",
+    "reason": "choices come from the case, not a fixed list"
+  }
+]

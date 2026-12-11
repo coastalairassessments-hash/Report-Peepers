@@ -1,0 +1,523 @@
+{
+  "s01": {
+    "Understanding the report": "You told me it would help most to: understand the report.",
+    "Knowing what to ask the inspector": "You told me it would help most to: know what to ask the inspector.",
+    "Spotting what may be missing": "You told me it would help most to: spot what may be missing.",
+    "Deciding what to do next": "You told me it would help most to: decide what to do next.",
+    "Something else": "You told me something else would help most."
+  },
+  "s03": {
+    "Brand new to it": "You told me reports like this are brand new to you.",
+    "I know a little": "You told me you know a little about reports like this.",
+    "I read them often": "You told me you read reports like this often."
+  },
+  "s05": {
+    "yes": "You told me something feels missing from the report.",
+    "no": "You told me nothing feels missing from the report.",
+    "not sure": "You told me you're not sure whether anything is missing from the report."
+  },
+  "s06": {
+    "yes": "You told me something you were told doesn't quite add up.",
+    "no": "You told me nothing you were told seems off.",
+    "not sure": "You told me you're not sure whether something you were told adds up."
+  },
+  "s07": {
+    "yes": "You told me you have already talked with the inspector about your questions.",
+    "no": "You told me you have not yet talked with the inspector about your questions."
+  },
+  "s08": {
+    "yes": "You told me there is a question you have been unsure about asking the inspector.",
+    "no": "You told me there is no question you have been unsure about asking the inspector."
+  },
+  "a01": {
+    "yes": "You told me the inspector said some things out loud about what they would or wouldn't check.",
+    "no": "You told me the inspector did not say anything out loud about what they would or wouldn't check.",
+    "not sure": "You told me you're not sure whether the inspector said anything out loud about what they would check."
+  },
+  "a10": {
+    "A friend": "You told me you found this inspector through a friend.",
+    "A web search": "You told me you found this inspector through a web search.",
+    "A realtor": "You told me you found this inspector through a realtor.",
+    "An insurance company": "You told me you found this inspector through an insurance company.",
+    "Something else": "You told me you found this inspector through something else."
+  },
+  "a12": {
+    "yes": "You told me the inspector explained what the inspection was for.",
+    "kind of": "You told me the inspector explained what the inspection was for, but only partly.",
+    "no": "You told me the inspector did not explain what the inspection was for."
+  },
+  "a13": {
+    "yes": "You told me you shared your worries with the inspector.",
+    "no": "You told me you did not share your worries with the inspector."
+  },
+  "a14": {
+    "yes": "You told me the inspector said they would use tools.",
+    "no": "You told me the inspector did not say they would use tools.",
+    "don't remember": "You told me you don't remember whether the inspector said they would use tools."
+  },
+  "a15": {
+    "yes": "You told me the inspector said lab testing would be part of it.",
+    "no": "You told me the inspector said lab testing would not be part of it.",
+    "not sure": "You told me you're not sure whether lab testing was to be part of it."
+  },
+  "a16": {
+    "yes": "You told me you were told what the report would look like or when you'd get it.",
+    "no": "You told me you were not told what the report would look like or when you'd get it.",
+    "not sure": "You told me you're not sure whether you were told what the report would look like or when you'd get it."
+  },
+  "a17": {
+    "yes": "You told me someone said what would happen after the report.",
+    "no": "You told me no one said what would happen after the report.",
+    "not sure": "You told me you're not sure whether anyone said what would happen after the report."
+  },
+  "a18": {
+    "yes": "You told me you signed or clicked something on the day.",
+    "no": "You told me you did not sign or click anything on the day.",
+    "not sure": "You told me you're not sure whether you signed or clicked anything on the day."
+  },
+  "a19": {
+    "yes": "You told me the inspector spoke about their own limits.",
+    "no": "You told me the inspector did not speak about their own limits.",
+    "not sure": "You told me you're not sure whether the inspector spoke about their own limits."
+  },
+  "r01": {
+    "A smell": "You told me you got the inspection because of a smell.",
+    "A stain": "You told me you got the inspection because of a stain.",
+    "A leak": "You told me you got the inspection because of a leak.",
+    "Buying": "You told me you got the inspection because of a purchase.",
+    "Selling": "You told me you got the inspection because of a sale.",
+    "An insurance claim": "You told me you got the inspection because of an insurance claim.",
+    "Renting": "You told me you got the inspection because of renting.",
+    "Peace of mind": "You told me you got the inspection because of peace of mind.",
+    "How someone felt at home": "You told me you got the inspection because of how someone felt at home.",
+    "Something else": "You told me you got the inspection because of something else."
+  },
+  "r04": {
+    "Bathroom": "You told me it was in the bathroom.",
+    "Kitchen": "You told me it was in the kitchen.",
+    "Bedroom": "You told me it was in the bedroom.",
+    "Living area": "You told me it was in the living area.",
+    "Closet": "You told me it was in the closet.",
+    "Attic": "You told me it was in the attic.",
+    "Garage": "You told me it was in the garage.",
+    "Crawlspace": "You told me it was in the crawlspace.",
+    "Outside": "You told me it was outside.",
+    "Whole house": "You told me it was throughout the whole house."
+  },
+  "r05": {
+    "better": "You told me it has gotten better since you first noticed it.",
+    "same": "You told me it has stayed the same since you first noticed it.",
+    "worse": "You told me it has gotten worse since you first noticed it."
+  },
+  "r06": {
+    "A leak": "You told me something happened just before: a leak.",
+    "A storm": "You told me something happened just before: a storm.",
+    "A flood": "You told me something happened just before: a flood.",
+    "A repair": "You told me something happened just before: a repair.",
+    "A move": "You told me something happened just before: a move.",
+    "None of these": "You told me nothing special happened just before."
+  },
+  "r07": {
+    "I own it": "You told me you own the home.",
+    "I rent it": "You told me you rent the home.",
+    "I'm thinking of buying it": "You told me you are thinking of buying the home."
+  },
+  "r08": {
+    "A realtor": "You told me others were part of the decision: a realtor.",
+    "An insurance company": "You told me others were part of the decision: an insurance company.",
+    "A landlord": "You told me others were part of the decision: a landlord.",
+    "A lender": "You told me others were part of the decision: a lender.",
+    "A lawyer": "You told me others were part of the decision: a lawyer.",
+    "A family member": "You told me others were part of the decision: a family member.",
+    "No one else": "You told me no one else was part of the decision."
+  },
+  "r09": {
+    "yes": "You told me someone required you to get this inspection.",
+    "no": "You told me no one required you to get this inspection.",
+    "not sure": "You told me you're not sure whether anyone required this inspection."
+  },
+  "r10": {
+    "Decide on a purchase": "You told me you most hoped to decide on a purchase.",
+    "File a claim": "You told me you most hoped to file a claim.",
+    "Plan a repair": "You told me you most hoped to plan a repair.",
+    "Ask for a fix": "You told me you most hoped to ask for a fix.",
+    "Feel at ease": "You told me you most hoped to feel at ease.",
+    "Something else": "You told me you hoped for something else afterward."
+  },
+  "r11": {
+    "yes": "You told me someone had looked at this problem before.",
+    "no": "You told me no one had looked at this problem before.",
+    "not sure": "You told me you're not sure whether anyone had looked at this problem before."
+  },
+  "r12": {
+    "yes": "You told me you tried something yourself first.",
+    "no": "You told me you did not try anything yourself first."
+  },
+  "r13": {
+    "yes": "You told me someone gave you their idea of what it was.",
+    "no": "You told me no one gave you their idea of what it was."
+  },
+  "r14": {
+    "Right away": "You told me you needed answers right away.",
+    "Within a week": "You told me you needed answers within a week.",
+    "Within a month": "You told me you needed answers within a month.",
+    "No rush": "You told me there was no rush for answers."
+  },
+  "r15": {
+    "A lot": "You told me price mattered a lot when you picked an inspector.",
+    "Some": "You told me price mattered some when you picked an inspector.",
+    "Not much": "You told me price did not matter much when you picked an inspector."
+  },
+  "r16": {
+    "Yes": "You told me there were other things you hoped the inspection would answer.",
+    "No": "You told me there were no other things you hoped it would answer.",
+    "Not sure": "You told me you're not sure whether there were other things you hoped it would answer."
+  },
+  "p01": {
+    "The inspector themselves": "You told me you dealt with the inspector directly when you booked.",
+    "An office person": "You told me you dealt with an office person when you booked.",
+    "An online form": "You told me you booked through an online form.",
+    "Someone else": "You told me you dealt with someone else when you booked."
+  },
+  "p02": {
+    "yes": "You told me the person who came was the one you booked with.",
+    "no": "You told me the person who came was not the one you booked with.",
+    "not sure": "You told me you're not sure the person who came was the one you booked with."
+  },
+  "p03": {
+    "yes": "You told me the inspector told you about their training or license, or showed you something.",
+    "no": "You told me the inspector did not tell you about their training or license.",
+    "not sure": "You told me you're not sure whether the inspector told you about their training or license."
+  },
+  "p04": {
+    "One": "You told me one person came to inspect.",
+    "Two": "You told me two people came to inspect.",
+    "More than two": "You told me more than two people came to inspect."
+  },
+  "p05": {
+    "The whole visit": "You told me you were there for the whole visit.",
+    "Part of it": "You told me you were there for part of the visit.",
+    "Not at all": "You told me you were not there for the visit."
+  },
+  "p06": {
+    "A family member": "You told me others were there: a family member.",
+    "A realtor": "You told me others were there: a realtor.",
+    "A contractor": "You told me others were there: a contractor.",
+    "The landlord": "You told me others were there: the landlord.",
+    "No one else": "You told me no one else was there."
+  },
+  "p07": {
+    "A plumber": "You told me others worked on the home around that time: a plumber.",
+    "A roofer": "You told me others worked on the home around that time: a roofer.",
+    "A cleanup crew": "You told me others worked on the home around that time: a cleanup crew.",
+    "Someone else": "You told me others worked on the home around that time: someone else.",
+    "No one": "You told me no one else worked on the home around that time."
+  },
+  "p08": {
+    "Me": "You told me you decided what the inspector was allowed to do.",
+    "The owner": "You told me the owner decided what the inspector was allowed to do.",
+    "A landlord": "You told me a landlord decided what the inspector was allowed to do.",
+    "An insurer": "You told me an insurer decided what the inspector was allowed to do.",
+    "The inspector": "You told me the inspector decided what they were allowed to do.",
+    "Not sure": "You told me you're not sure who decided what the inspector was allowed to do."
+  },
+  "p09": {
+    "yes": "You told me someone asked the inspector to skip or stay out of an area.",
+    "no": "You told me no one asked the inspector to skip any area.",
+    "not sure": "You told me you're not sure whether anyone asked the inspector to skip an area."
+  },
+  "p10": {
+    "Just me": "You told me only you received a copy of the report.",
+    "A realtor": "You told me copies of the report went to: a realtor.",
+    "An insurer": "You told me copies of the report went to: an insurer.",
+    "A lawyer": "You told me copies of the report went to: a lawyer.",
+    "A contractor": "You told me copies of the report went to: a contractor.",
+    "Others": "You told me copies of the report went to: others."
+  },
+  "p11": {
+    "yes": "You told me the inspector talked with someone else about your home.",
+    "no": "You told me the inspector did not talk with anyone else about your home.",
+    "not sure": "You told me you're not sure whether the inspector talked with anyone else about your home."
+  },
+  "p12": {
+    "yes": "You told me you felt free to ask questions during the visit.",
+    "mostly": "You told me you felt free to ask questions during the visit, for the most part.",
+    "no": "You told me you did not feel free to ask questions during the visit."
+  },
+  "p13": {
+    "yes": "You told me the inspector seemed to listen to your concerns.",
+    "mostly": "You told me the inspector seemed to listen to your concerns, for the most part.",
+    "no": "You told me the inspector did not seem to listen to your concerns."
+  },
+  "p14": {
+    "yes": "You told me the inspector arrived when they said and seemed ready.",
+    "mostly": "You told me the inspector arrived when they said and seemed ready, for the most part.",
+    "no": "You told me the inspector did not arrive when they said or did not seem ready."
+  },
+  "p15": {
+    "A card": "You told me the inspector left you with: a card.",
+    "A handout": "You told me the inspector left you with: a handout.",
+    "A summary": "You told me the inspector left you with: a summary.",
+    "A list of next steps": "You told me the inspector left you with: a list of next steps.",
+    "Nothing": "You told me the inspector left you with nothing."
+  },
+  "p16": {
+    "yes": "You told me you talked with the inspector again after the visit.",
+    "no": "You told me you did not talk with the inspector again after the visit."
+  },
+  "p17": {
+    "yes": "You told me the inspector or their company offered to do repairs, cleanup, or testing.",
+    "no": "You told me no one offered repairs, cleanup, or testing.",
+    "not sure": "You told me you're not sure whether repairs, cleanup, or testing were offered."
+  },
+  "m02": {
+    "The attic": "You told me the inspector looked in: the attic.",
+    "The crawlspace": "You told me the inspector looked in: the crawlspace.",
+    "The garage": "You told me the inspector looked in: the garage.",
+    "Under the sinks": "You told me the inspector looked in: under the sinks."
+  },
+  "m03": {
+    "yes": "You told me the inspector walked around the outside of the home.",
+    "no": "You told me the inspector did not walk around the outside of the home.",
+    "not sure": "You told me you're not sure whether the inspector walked around the outside of the home."
+  },
+  "m04": {
+    "yes": "You told me you saw the inspector use a moisture meter.",
+    "no": "You told me you did not see the inspector use a moisture meter.",
+    "not sure": "You told me you're not sure whether you saw the inspector use a moisture meter."
+  },
+  "m05": {
+    "yes": "You told me you saw the inspector use a thermal camera.",
+    "no": "You told me you did not see the inspector use a thermal camera.",
+    "not sure": "You told me you're not sure whether you saw the inspector use a thermal camera."
+  },
+  "m06": {
+    "yes": "You told me you saw the inspector use a small camera or scope inside closed spaces.",
+    "no": "You told me you did not see the inspector use a small camera or scope inside closed spaces.",
+    "not sure": "You told me you're not sure whether you saw the inspector use a small camera or scope inside closed spaces."
+  },
+  "m07": {
+    "yes": "You told me the inspector opened or looked behind something.",
+    "no": "You told me the inspector did not open or look behind anything.",
+    "not sure": "You told me you're not sure whether the inspector opened or looked behind something."
+  },
+  "m08": {
+    "yes": "You told me the inspector looked at the air conditioner, air handler, or vents.",
+    "no": "You told me the inspector did not look at the air conditioner, air handler, or vents.",
+    "not sure": "You told me you're not sure whether the inspector looked at the air conditioner, air handler, or vents."
+  },
+  "m09": {
+    "yes": "You told me the inspector took samples.",
+    "no": "You told me the inspector did not take any samples.",
+    "not sure": "You told me you're not sure whether the inspector took samples."
+  },
+  "m11": {
+    "yes": "You told me the inspector took an outdoor sample to compare.",
+    "no": "You told me the inspector did not take an outdoor sample.",
+    "not sure": "You told me you're not sure whether the inspector took an outdoor sample to compare."
+  },
+  "m12": {
+    "yes": "You told me the inspector took photos.",
+    "no": "You told me the inspector did not take photos.",
+    "not sure": "You told me you're not sure whether the inspector took photos."
+  },
+  "m13": {
+    "yes": "You told me the inspector wrote down or called out readings.",
+    "no": "You told me the inspector did not write down or call out readings.",
+    "not sure": "You told me you're not sure whether the inspector wrote down or called out readings."
+  },
+  "m14": {
+    "yes": "You told me the inspector explained what they were doing as they went.",
+    "mostly": "You told me the inspector mostly explained what they were doing as they went.",
+    "no": "You told me the inspector did not explain what they were doing."
+  },
+  "m15": {
+    "yes": "You told me the inspector tried to find where the water was coming from.",
+    "no": "You told me the inspector did not try to find where the water was coming from.",
+    "not sure": "You told me you're not sure whether the inspector tried to find where the water was coming from."
+  },
+  "c01": {
+    "A house": "You told me the home is a house.",
+    "A condo": "You told me the home is a condo.",
+    "A townhome": "You told me the home is a townhome.",
+    "An apartment": "You told me the home is an apartment.",
+    "A mobile home": "You told me the home is a mobile home."
+  },
+  "c02": {
+    "Under 10 years": "You told me the home is under 10 years old.",
+    "10 to 30 years": "You told me the home is 10 to 30 years old.",
+    "30 to 60 years": "You told me the home is 30 to 60 years old.",
+    "Older than 60 years": "You told me the home is older than 60 years."
+  },
+  "c03": {
+    "A leak": "You told me the home has had water trouble before: a leak.",
+    "A flood": "You told me the home has had water trouble before: a flood.",
+    "A storm": "You told me the home has had water trouble before: a storm.",
+    "A past mold problem": "You told me the home has had water trouble before: a past mold problem.",
+    "None that I know of": "You told me you know of no earlier water trouble."
+  },
+  "c04": {
+    "Dry": "You told me the weather was dry on inspection day.",
+    "Humid": "You told me the weather was humid on inspection day.",
+    "Rainy": "You told me the weather was rainy on inspection day.",
+    "Stormy": "You told me the weather was stormy on inspection day."
+  },
+  "c05": {
+    "Yes": "You told me it had rained in the day or two before.",
+    "No": "You told me it had not rained in the day or two before.",
+    "Not sure": "You told me you're not sure whether it had rained in the day or two before."
+  },
+  "c06": {
+    "Yes": "You told me the heating or air conditioning was running during the visit.",
+    "No": "You told me the heating or air conditioning was not running during the visit.",
+    "Not sure": "You told me you're not sure whether the heating or air conditioning was running."
+  },
+  "c07": {
+    "Yes": "You told me the windows and doors were closed for a good while before the visit.",
+    "No": "You told me the windows and doors were not closed for a good while before the visit.",
+    "Not sure": "You told me you're not sure how long the windows and doors had been closed."
+  },
+  "c08": {
+    "Lived in": "You told me the home was lived in at the time.",
+    "Furnished": "You told me the home was furnished at the time.",
+    "Empty": "You told me the home was empty at the time."
+  },
+  "c09": {
+    "Stored boxes": "You told me something was in the inspector's way: stored boxes.",
+    "Furniture": "You told me something was in the inspector's way: furniture.",
+    "A locked room": "You told me something was in the inspector's way: a locked room.",
+    "A blocked attic hatch": "You told me something was in the inspector's way: a blocked attic hatch.",
+    "Nothing was in the way": "You told me nothing was in the inspector's way."
+  },
+  "c10": {
+    "Cleaning": "You told me something was done to the home shortly before the visit: cleaning.",
+    "Painting": "You told me something was done to the home shortly before the visit: painting.",
+    "New flooring": "You told me something was done to the home shortly before the visit: new flooring.",
+    "A repair": "You told me something was done to the home shortly before the visit: a repair.",
+    "Nothing": "You told me nothing was done to the home shortly before the visit."
+  },
+  "c11": {
+    "yes": "You told me there was a known leak at the time.",
+    "no": "You told me there was no known leak at the time.",
+    "not sure": "You told me you're not sure whether there was a leak at the time."
+  },
+  "c12": {
+    "yes": "You told me there was a smell you could notice.",
+    "no": "You told me there was no smell you could notice."
+  },
+  "c13": {
+    "yes": "You told me there were visible spots, stains, or fuzzy patches.",
+    "no": "You told me there were no visible spots, stains, or fuzzy patches."
+  },
+  "c14": {
+    "Cooking": "You told me something was going on in the home that day: cooking.",
+    "Cleaning": "You told me something was going on in the home that day: cleaning.",
+    "Pets": "You told me something was going on in the home that day: pets.",
+    "Smoking": "You told me something was going on in the home that day: smoking.",
+    "Construction nearby": "You told me something was going on in the home that day: construction nearby.",
+    "Nothing": "You told me nothing unusual was going on in the home that day."
+  },
+  "c15": {
+    "A pool": "You told me the home has something that adds moisture: a pool.",
+    "A spa": "You told me the home has something that adds moisture: a spa.",
+    "A humidifier": "You told me the home has something that adds moisture: a humidifier.",
+    "A big aquarium": "You told me the home has something that adds moisture: a big aquarium.",
+    "Lots of plants": "You told me the home has something that adds moisture: lots of plants.",
+    "None of these": "You told me nothing in the home adds moisture."
+  },
+  "c16": {
+    "Days": "You told me the home had been closed up or empty for days.",
+    "Weeks": "You told me the home had been closed up or empty for weeks.",
+    "Months": "You told me the home had been closed up or empty for months.",
+    "It was lived in": "You told me the home was lived in before the visit."
+  },
+  "c17": {
+    "Damp": "You told me the home felt damp that day.",
+    "Dry": "You told me the home felt dry that day.",
+    "About normal": "You told me the home felt about normal that day."
+  },
+  "w01": {
+    "The same day": "You told me you got the report the same day.",
+    "Within a few days": "You told me you got the report within a few days.",
+    "Within a week": "You told me you got the report within a week.",
+    "Longer": "You told me the report took longer than a week."
+  },
+  "w02": {
+    "yes": "You told me you got the report in a form you could easily read and keep.",
+    "mostly": "You told me you got the report mostly in a form you could easily read and keep.",
+    "no": "You told me the report did not come in a form you could easily read and keep."
+  },
+  "w03": {
+    "yes": "You told me you understood what the report was telling you.",
+    "mostly": "You told me you mostly understood what the report was telling you.",
+    "no": "You told me you did not understand what the report was telling you."
+  },
+  "w05": {
+    "yes": "You told me the report matched what the inspector said out loud.",
+    "mostly": "You told me the report mostly matched what the inspector said out loud.",
+    "no": "You told me the report did not match what the inspector said out loud.",
+    "not sure": "You told me you're not sure whether the report matched what the inspector said out loud."
+  },
+  "w06": {
+    "yes": "You told me the report matched what you saw in the home.",
+    "mostly": "You told me the report mostly matched what you saw in the home.",
+    "no": "You told me the report did not match what you saw in the home.",
+    "not sure": "You told me you're not sure whether the report matched what you saw in the home."
+  },
+  "w07": {
+    "yes": "You told me you asked about something the report did not mention.",
+    "no": "You told me there was nothing you asked about that the report left out."
+  },
+  "w08": {
+    "yes": "You told me you asked the inspector follow-up questions after the report.",
+    "no": "You told me you did not ask the inspector follow-up questions after the report."
+  },
+  "w09": {
+    "yes": "You told me you got clear answers to your follow-up questions.",
+    "mostly": "You told me you mostly got clear answers to your follow-up questions.",
+    "no": "You told me you did not get clear answers to your follow-up questions.",
+    "not applicable": "You told me you had no follow-up questions to answer."
+  },
+  "w10": {
+    "A new stain": "You told me something has changed in the home since the visit: a new stain.",
+    "A leak": "You told me something has changed in the home since the visit: a leak.",
+    "A smell": "You told me something has changed in the home since the visit: a smell.",
+    "A repair": "You told me something has changed in the home since the visit: a repair.",
+    "Nothing": "You told me nothing has changed in the home since the visit."
+  },
+  "w11": {
+    "Repairs": "You told me work has been done since: repairs.",
+    "Cleanup": "You told me work has been done since: cleanup.",
+    "A new test": "You told me work has been done since: a new test.",
+    "Nothing": "You told me no work has been done since."
+  },
+  "w12": {
+    "yes": "You told me someone else has looked at the home since.",
+    "no": "You told me no one else has looked at the home since."
+  },
+  "w13": {
+    "yes": "You told me someone told you something different from what the report says.",
+    "no": "You told me no one told you anything different from what the report says.",
+    "not sure": "You told me you're not sure whether anyone told you something different."
+  },
+  "w14": {
+    "Decide on a purchase": "You told me the report helped you: decide on a purchase.",
+    "Plan a repair": "You told me the report helped you: plan a repair.",
+    "File a claim": "You told me the report helped you: file a claim.",
+    "Ask for a fix": "You told me the report helped you: ask for a fix.",
+    "Nothing yet": "You told me the report has not helped you do anything yet."
+  },
+  "w16": {
+    "Talk to the inspector": "You told me you plan to talk to the inspector next.",
+    "Hire someone": "You told me you plan to hire someone next.",
+    "Wait and watch": "You told me you plan to wait and watch.",
+    "Not sure": "You told me you're not sure what to do next."
+  },
+  "w17": {
+    "Very unhappy": "You told me the inspection left you very unhappy.",
+    "Unhappy": "You told me the inspection left you unhappy.",
+    "Okay": "You told me the inspection felt okay.",
+    "Happy": "You told me the inspection left you happy.",
+    "Very happy": "You told me the inspection left you very happy."
+  }
+}

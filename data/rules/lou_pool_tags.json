@@ -1,0 +1,353 @@
+{
+ "a01": [
+  "scope_spoken"
+ ],
+ "a03": [
+  "scope_spoken"
+ ],
+ "a04": [
+  "scope_limits"
+ ],
+ "a05": [
+  "visit_duration"
+ ],
+ "a06": [
+  "price_package"
+ ],
+ "a07": [
+  "access_limits"
+ ],
+ "a08": [
+  "findings_spoken"
+ ],
+ "a09": [
+  "scope_spoken"
+ ],
+ "a10": [
+  "how_found"
+ ],
+ "a11": [
+  "pre_booking"
+ ],
+ "a12": [
+  "purpose_explained"
+ ],
+ "a13": [
+  "concern_shared"
+ ],
+ "a14": [
+  "tools_used"
+ ],
+ "a15": [
+  "sampling"
+ ],
+ "a16": [
+  "report_timing"
+ ],
+ "a17": [
+  "next_steps"
+ ],
+ "a18": [
+  "paperwork"
+ ],
+ "a19": [
+  "inspector_limits"
+ ],
+ "a20": [
+  "expectation_gap"
+ ],
+ "c01": [
+  "building"
+ ],
+ "c02": [
+  "building"
+ ],
+ "c03": [
+  "water_history"
+ ],
+ "c04": [
+  "conditions"
+ ],
+ "c05": [
+  "conditions"
+ ],
+ "c06": [
+  "conditions"
+ ],
+ "c07": [
+  "conditions"
+ ],
+ "c08": [
+  "occupancy"
+ ],
+ "c09": [
+  "access_limits"
+ ],
+ "c10": [
+  "recent_work"
+ ],
+ "c11": [
+  "water_history"
+ ],
+ "c12": [
+  "observations"
+ ],
+ "c13": [
+  "observations"
+ ],
+ "c14": [
+  "conditions"
+ ],
+ "c15": [
+  "conditions"
+ ],
+ "c16": [
+  "occupancy"
+ ],
+ "c17": [
+  "observations"
+ ],
+ "c18": [
+  "conditions"
+ ],
+ "m02": [
+  "areas_checked"
+ ],
+ "m03": [
+  "areas_checked"
+ ],
+ "m04": [
+  "tools_used"
+ ],
+ "m05": [
+  "tools_used"
+ ],
+ "m06": [
+  "tools_used"
+ ],
+ "m07": [
+  "areas_checked"
+ ],
+ "m08": [
+  "areas_checked"
+ ],
+ "m09": [
+  "sampling"
+ ],
+ "m10": [
+  "sampling"
+ ],
+ "m11": [
+  "sampling"
+ ],
+ "m12": [
+  "documentation"
+ ],
+ "m13": [
+  "documentation"
+ ],
+ "m14": [
+  "communication"
+ ],
+ "m15": [
+  "source_search"
+ ],
+ "m16": [
+  "inspector_questions"
+ ],
+ "m17": [
+  "inspector_limits"
+ ],
+ "m18": [
+  "expectation_gap"
+ ],
+ "p01": [
+  "booking_contact"
+ ],
+ "p02": [
+  "inspector_identity"
+ ],
+ "p03": [
+  "credentials"
+ ],
+ "p04": [
+  "inspector_identity"
+ ],
+ "p05": [
+  "presence"
+ ],
+ "p06": [
+  "presence"
+ ],
+ "p07": [
+  "other_work"
+ ],
+ "p08": [
+  "access_limits"
+ ],
+ "p09": [
+  "access_limits"
+ ],
+ "p10": [
+  "report_sharing"
+ ],
+ "p11": [
+  "third_party"
+ ],
+ "p12": [
+  "communication"
+ ],
+ "p13": [
+  "communication"
+ ],
+ "p14": [
+  "professionalism"
+ ],
+ "p15": [
+  "handout"
+ ],
+ "p16": [
+  "inspector_followup"
+ ],
+ "p17": [
+  "conflict_check"
+ ],
+ "p18": [
+  "third_party"
+ ],
+ "r01": [
+  "motive"
+ ],
+ "r02": [
+  "history"
+ ],
+ "r03": [
+  "history"
+ ],
+ "r04": [
+  "location"
+ ],
+ "r05": [
+  "trend"
+ ],
+ "r06": [
+  "trigger"
+ ],
+ "r07": [
+  "occupancy"
+ ],
+ "r08": [
+  "third_party"
+ ],
+ "r09": [
+  "third_party"
+ ],
+ "r10": [
+  "goal"
+ ],
+ "r11": [
+  "prior_look"
+ ],
+ "r12": [
+  "self_action"
+ ],
+ "r13": [
+  "prior_look"
+ ],
+ "r14": [
+  "urgency"
+ ],
+ "r15": [
+  "price_sensitivity"
+ ],
+ "r16": [
+  "expectation_gap"
+ ],
+ "r18": [
+  "motive"
+ ],
+ "s01": [
+  "goal"
+ ],
+ "s02": [
+  "goal"
+ ],
+ "s03": [
+  "experience"
+ ],
+ "s04": [
+  "report_clarity"
+ ],
+ "s05": [
+  "report_gaps"
+ ],
+ "s06": [
+  "expectation_gap"
+ ],
+ "s07": [
+  "inspector_followup"
+ ],
+ "s08": [
+  "inspector_followup"
+ ],
+ "s09": [
+  "goal"
+ ],
+ "s10": [
+  "goal"
+ ],
+ "w01": [
+  "report_timing"
+ ],
+ "w02": [
+  "report_format"
+ ],
+ "w03": [
+  "report_clarity"
+ ],
+ "w04": [
+  "report_clarity"
+ ],
+ "w05": [
+  "report_match"
+ ],
+ "w06": [
+  "report_match"
+ ],
+ "w07": [
+  "report_gaps"
+ ],
+ "w08": [
+  "inspector_followup"
+ ],
+ "w09": [
+  "inspector_followup"
+ ],
+ "w10": [
+  "since_change"
+ ],
+ "w11": [
+  "since_change"
+ ],
+ "w12": [
+  "second_opinion"
+ ],
+ "w13": [
+  "second_opinion"
+ ],
+ "w14": [
+  "report_use"
+ ],
+ "w15": [
+  "report_gaps"
+ ],
+ "w16": [
+  "next_steps"
+ ],
+ "w17": [
+  "satisfaction"
+ ],
+ "w18": [
+  "satisfaction"
+ ]
+}
