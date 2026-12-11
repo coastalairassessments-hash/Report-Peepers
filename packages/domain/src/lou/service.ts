@@ -46,7 +46,8 @@ export class LouService {
   }
   private async save(c: E.LouCase) { await this.d.store.put(c); return c; }
 
-  open(i: { id: string; name: string; email: string; report: E.ReportInput }) {
+  async open(i: { id: string; name: string; email: string; report: E.ReportInput }) {
+    if (await this.d.store.get(i.id)) throw new Error(`Case ${i.id} already exists.`);
     return this.save(E.openCase({ ...i, paid_at: this.d.now() }, this.d.settings));
   }
   async chooseTime(id: string, choice: TimeChoice) { return this.save(E.recordTime(await this.load(id), choice)); }

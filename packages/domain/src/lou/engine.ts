@@ -44,6 +44,7 @@ export const openCase = (i: { id: string; name: string; email: string; paid_at: 
   left_early_at: null, core_done: false, unsubscribed: false, checkin_ticked: false, delivered_at: null, pause_shown: false, warm_used: [], sent: [], review: null, notes: [],
 });
 
+export const MAX_TYPED = 2000;
 export const status = (c: LouCase): StatusLine => statusLine(c.stage);
 
 const go = (c: LouCase, to: Stage): LouCase => ({ ...c, stage: moveTo(c.stage, to) });
@@ -66,6 +67,8 @@ export function recordAnswer(c: LouCase, id: string, picks: string[], pool: Pool
     for (const p of picks) if (!q.options!.includes(p)) throw new Error(`Unknown answer for ${id}: ${p}.`);
   } else if (picks.length !== 1 || picks[0]!.trim() === "") {
     throw new Error(`${id} takes one typed answer.`);
+  } else if (picks[0]!.length > MAX_TYPED) {
+    throw new Error(`${id}: typed answers are limited to ${MAX_TYPED} characters.`);
   }
   let next: LouCase = { ...started(c), session: answer(c.session, id, picks) };
   if (q.kind === "tap" && text[id]) {

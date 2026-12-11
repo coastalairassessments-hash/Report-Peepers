@@ -159,3 +159,13 @@ describe("preference and note operations", () => {
     expect(r.reply).toMatch(/Thank you/);
   });
 });
+
+describe("opening", () => {
+  it("never overwrites an existing case", async () => {
+    const { svc } = make();
+    await svc.open({ id: "dup", name: "A", email: "a@example.test", report });
+    await svc.chooseTime("dup", "ten");
+    await expect(svc.open({ id: "dup", name: "B", email: "b@example.test", report })).rejects.toThrow(/already exists/);
+    expect((await svc.nextQuestions("dup")).every((q) => q.id !== "s00c")).toBe(true);
+  });
+});

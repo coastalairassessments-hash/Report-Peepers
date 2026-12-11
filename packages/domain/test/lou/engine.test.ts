@@ -142,3 +142,11 @@ describe("preferences and notes", () => {
     expect(() => E.addFeedbackNote(c, { finding_id: "g1", text: "  " }, T0)).toThrow(/empty/);
   });
 });
+
+describe("input limits and reopening a case id", () => {
+  it("typed answers are limited to 2000 characters", () => {
+    const c = E.recordTime(open(), "ten");
+    expect(() => E.recordAnswer(c, "s02", ["x".repeat(2001)], pool, S)).toThrow(/2000/);
+    expect(() => E.recordAnswer(c, "s02", ["x".repeat(2000)], pool, S)).not.toThrow();
+  });
+});
