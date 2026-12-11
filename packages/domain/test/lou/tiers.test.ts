@@ -66,3 +66,14 @@ describe("time choice and tiers (TIM-001 to TIM-003)", () => {
     expect(s).toEqual({ time_choice: null, answers: {} });
   });
 });
+
+describe("follow-ups open only on the right answer (shipped pool)", () => {
+  const base = () => chooseTime(newSession(), "take_your_time");
+  it("a 'no' to a01 keeps its follow-ups hidden; a 'yes' shows them", () => {
+    expect(ids(visibleQuestions(shipped, answer(base(), "a01", ["no"])))).not.toContain("a03");
+    expect(ids(visibleQuestions(shipped, answer(base(), "a01", ["yes"])))).toContain("a03");
+  });
+  it("follow-ups stay hidden until the opener is answered", () => {
+    expect(ids(visibleQuestions(shipped, base()))).not.toContain("a03");
+  });
+});

@@ -32,6 +32,8 @@ describe("lou settings (SET-001)", () => {
       retention_days: 730,
       checkin_days_after_delivery: 7,
       late_notice_lead_minutes: 15,
+      base_fee_cents: 3900,
+      page_ceiling: 500,
     });
   });
 

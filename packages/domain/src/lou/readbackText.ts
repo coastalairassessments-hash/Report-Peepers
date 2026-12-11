@@ -19,3 +19,11 @@ export function readBackSentence(questionId: string, taps: string[], text: ReadB
   });
   return out.length === 1 ? out[0]! : out;
 }
+
+/** Several taps on one question read back as one point: one "You told me", the rest joined with semicolons. */
+export function joinSentences(sentences: string[]): string {
+  const [first, ...rest] = sentences;
+  if (first === undefined) return "";
+  const tail = rest.map((s) => s.replace(/^You told me /, "").replace(/\.$/, ""));
+  return [first.replace(/\.$/, ""), ...tail].join("; ") + ".";
+}

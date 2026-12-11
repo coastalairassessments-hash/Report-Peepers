@@ -39,14 +39,21 @@ const interviewOrder = (a: PoolQuestion, b: PoolQuestion) =>
  */
 export function visibleQuestions(pool: PoolQuestion[], s: LouSession): PoolQuestion[] {
   const openedBy = new Map<string, string>();
+  const byId = new Map(pool.map((q) => [q.id, q]));
   for (const q of pool) for (const o of q.opens ?? []) openedBy.set(o, q.id);
+  const opened = (opener: string) => {
+    const given = s.answers[opener];
+    if (!given) return false;
+    const when = byId.get(opener)?.opens_when;
+    return when === undefined || given.some((g) => when.includes(g));
+  };
   const timeQ = pool.find((q) => q.id === TIME_QUESTION_ID);
 
   return pool
     .filter((q) => {
       if (s.answers[q.id]) return false;
       const opener = openedBy.get(q.id);
-      if (opener !== undefined && !s.answers[opener]) return false;
+      if (opener !== undefined && !opened(opener)) return false;
       if (s.time_choice === null) {
         return timeQ !== undefined && opener === undefined && interviewOrder(q, timeQ) <= 0;
       }

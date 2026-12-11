@@ -91,3 +91,9 @@ describe("what-we-learn tags (Q11)", () => {
     for (const q of loadLouPool()) if (!SKIP.includes(q.id)) expect(q.learns.length, q.id).toBeGreaterThan(0);
   });
 });
+
+describe("opens_when", () => {
+  it("rejects an opens_when answer the opener does not offer", () => {
+    expect(() => loadLouPool(withChange((q) => { q[0]!.opens_when = ["maybe"]; }))).toThrow(/opens_when/);
+  });
+});

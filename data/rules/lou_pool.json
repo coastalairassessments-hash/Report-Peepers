@@ -217,6 +217,17 @@
     "learns": [
       "scope_spoken"
     ],
+    "opens": [
+      "a03",
+      "a04",
+      "a05",
+      "a06",
+      "a07",
+      "a08"
+    ],
+    "opens_when": [
+      "yes"
+    ],
     "why_group": "agreed",
     "source": "built",
     "kind": "tap",
@@ -1297,6 +1308,13 @@
     "learns": [
       "sampling"
     ],
+    "opens": [
+      "m10",
+      "m11"
+    ],
+    "opens_when": [
+      "yes"
+    ],
     "why_group": "done",
     "source": "draft",
     "kind": "tap",
@@ -1918,6 +1936,12 @@
     "text": "Did you ask the inspector any follow-up questions after you got the report?",
     "learns": [
       "inspector_followup"
+    ],
+    "opens": [
+      "w09"
+    ],
+    "opens_when": [
+      "yes"
     ],
     "why_group": "since",
     "source": "draft",

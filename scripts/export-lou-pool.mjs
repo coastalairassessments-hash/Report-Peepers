@@ -8,6 +8,8 @@ import { join } from "node:path";
 const extra = JSON.parse(readFileSync("data/rules/lou_pool_options.json", "utf8"));
 // Category tags for "what we learn" counts (draft, awaiting Cory). Never free text (L18).
 const tags = JSON.parse(readFileSync("data/rules/lou_pool_tags.json", "utf8"));
+// Follow-ups: which question opens which, and on which answers (draft, awaiting Cory).
+const links = JSON.parse(readFileSync("data/rules/lou_pool_links.json", "utf8"));
 
 const dir = "docs/lou_questions";
 const AREAS = ["start", "agreed", "why", "who", "done", "building", "since"];
@@ -32,7 +34,7 @@ for (const f of files) {
     const source = (lines.match(/^- Source: (.*)$/m) ?? [])[1] ?? "draft";
     const tier = (TIERS.find(([k]) => asked.startsWith(k)) ?? [null, null])[1];
     order += 1;
-    const base = { id, area, order, tier, text, learns: tags[id] ?? [], why_group: area, source };
+    const base = { id, area, order, tier, text, learns: tags[id] ?? [], ...(links[id] ? { opens: links[id].opens, opens_when: links[id].when } : {}), why_group: area, source };
 
     let kind, options;
     if (/^typed|^optional, can skip|^month and year/.test(type)) kind = "typed";

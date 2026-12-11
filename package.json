@@ -13,6 +13,7 @@
     "test": "npm run test --workspaces --if-present",
     "scorecard": "node scripts/scorecard.mjs",
     "check": "npm run typecheck && npm run test && npm run scorecard",
+    "demo:lou": "npm run demo:lou -w @report-peepers/domain",
     "setup:typst": "node scripts/install-typst.mjs"
   }
 }

@@ -96,3 +96,6 @@ Johnathan: the upload screen must show the items in `data/rules/acknowledgments.
 
 ## Lou's conversation (E25)
 Engine: `packages/domain/src/interview/conversation.ts`, questions in `data/rules/lou_conversation.json`, pipeline steps in `src/pipeline/conversation.ts` (`conversationStep`, `answerConversationStep`, `stopConversationStep`, `conversationRecord`), store interface `conversationStore.ts`. Wire `svc.conversations` (in-memory store exists; a real one is needed). Open after payment until delivery, owner only. Typed text never goes to a model. Deleted by `purgeExpired`, kept during a legal hold.
+
+## 2026-12-10 update
+Homeowner case engine, service with ports, fake email and payments, fee quote, retention purge, conditional follow-ups, read-back sentences, pool tags, SQL schema draft and `npm run demo:lou` are built. See docs/ARCHITECTURE_LOU.md and docs/JOHNATHAN_TASKS.md.

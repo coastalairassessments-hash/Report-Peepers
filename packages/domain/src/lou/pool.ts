@@ -16,6 +16,8 @@ export interface PoolQuestion {
   /** Tap all that fit (tap questions with two or more options only). */
   multi?: boolean;
   opens?: string[];
+  /** Answers of this question that open its follow-ups. Absent means any answer opens them. */
+  opens_when?: string[];
   learns: string[];
   why_group: string;
   source: string;
@@ -47,6 +49,7 @@ export function loadLouPool(path = resolve(import.meta.dirname, "../../../../dat
     if (q.kind === "tap" && (!Array.isArray(q.options) || q.options.length === 0)) bad(`${q.id}: a tap question needs options.`);
     if (q.multi !== undefined && (q.multi !== true || q.kind !== "tap" || (q.options?.length ?? 0) < 2)) bad(`${q.id}: multi is only for a tap question with two or more options.`);
     for (const o of q.opens ?? []) if (!ids.has(o)) bad(`${q.id}: opens ${o}, which does not exist.`);
+    if (q.opens_when !== undefined && ((q.opens ?? []).length === 0 || !q.opens_when.every((a) => q.options?.includes(a)))) bad(`${q.id}: opens_when needs opens and answers the question offers.`);
     if (!Array.isArray(q.learns) || !q.learns.every((t) => typeof t === "string" && TAG.test(t))) {
       bad(`${q.id}: learns holds category tags only (lowercase, no spaces).`);
     }

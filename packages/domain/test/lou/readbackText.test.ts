@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { loadLouPool } from "../../src/lou/pool.js";
-import { loadReadBackText, readBackSentence } from "../../src/lou/readbackText.js";
+import { joinSentences, loadReadBackText, readBackSentence } from "../../src/lou/readbackText.js";
 import { wordingProblems } from "../../src/integrity.js";
 
 const EXCLUDED = ["s00a", "s00b", "s00c", "w19"];
@@ -31,5 +31,15 @@ describe("read-back sentences (Q8)", () => {
   it("fails closed on an unknown question or answer", () => {
     expect(() => readBackSentence("zzz", ["x"])).toThrow(/Unknown/);
     expect(() => readBackSentence("r05", ["sideways"])).toThrow(/Unknown/);
+  });
+});
+
+describe("joining several taps into one point", () => {
+  it("keeps one 'You told me' and joins the rest with semicolons", () => {
+    const j = joinSentences(["You told me you got the inspection because of a smell.", "You told me you got the inspection because of a stain."]);
+    expect(j).toBe("You told me you got the inspection because of a smell; you got the inspection because of a stain.");
+  });
+  it("leaves a single sentence alone", () => {
+    expect(joinSentences(["You told me it has gotten worse."])).toBe("You told me it has gotten worse.");
   });
 });
