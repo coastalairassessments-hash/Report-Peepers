@@ -1,0 +1,42 @@
+[
+ {
+  "question": "r01",
+  "answer": "Buying",
+  "event": "buying"
+ },
+ {
+  "question": "r01",
+  "answer": "Selling",
+  "event": "selling"
+ },
+ {
+  "question": "s00b",
+  "answer": "Worried",
+  "event": "worried"
+ },
+ {
+  "question": "s00b",
+  "answer": "Unsure",
+  "event": "worried"
+ },
+ {
+  "question": "s00c",
+  "answer": "A few minutes (about 5)",
+  "event": "short_on_time"
+ },
+ {
+  "question": "w03",
+  "answer": "no",
+  "event": "hard_to_follow"
+ },
+ {
+  "question": "a16",
+  "answer": "no",
+  "event": "not_given"
+ },
+ {
+  "question": "p15",
+  "answer": "Nothing",
+  "event": "not_given"
+ }
+]

@@ -51,7 +51,7 @@ export class LouService {
   async answer(id: string, q: string, picks: string[]) {
     const r = E.recordAnswer(await this.load(id), q, picks, this.d.pool, this.d.settings);
     await this.save(r.case);
-    return { pause: r.pause };
+    return { pause: r.pause, warm: r.warm };
   }
   async replyToPause(id: string, choice: "continue" | "later") {
     const r = E.replyToPause(await this.load(id), choice, this.d.now());
@@ -62,7 +62,7 @@ export class LouService {
   async fix(id: string, point: string) {
     const r = E.fixReadBack(await this.load(id), point);
     await this.save(r.case);
-    return { reask: r.reask };
+    return { reask: r.reask, warm: r.warm };
   }
   async leaveEarly(id: string) { return this.save(E.leaveEarly(await this.load(id), this.d.now())); }
   async resume(id: string) { return this.save(E.resume(await this.load(id))); }

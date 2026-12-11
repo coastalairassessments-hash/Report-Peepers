@@ -4,12 +4,13 @@ import { buildLayout, type Layout, type LayoutGap, type ReportFacts } from "./la
 import type { PoolQuestion } from "./pool.js";
 import { confirmPoint, fixPoint, whatYouToldMe, type Point } from "./readback.js";
 import { joinSentences, loadReadBackText, readBackSentence, type ReadBackText } from "./readbackText.js";
+import { loadWarmTriggers, nextWarm, warmEventsFor } from "./warm.js";
 import { selectReportQuestions, type ReportGap } from "./reportQuestions.js";
 import { dueEmails, markSent, reopenQuote, type CaseClock } from "./schedule.js";
 import type { LouSettings } from "./settings.js";
 import { statusLine, type Stage, type StatusLine } from "./status.js";
 import { moveTo } from "./stages.js";
-import { answer, chooseTime, newSession, type LouSession, type TimeChoice } from "./tiers.js";
+import { answer, chooseTime, newSession, visibleQuestions, type LouSession, type TimeChoice } from "./tiers.js";
 
 /** What the report analysis hands the homeowner side: gaps found and facts about the report (synthetic until the gap engine is joined). */
 export interface ReportInput { gaps: ReportGap[]; facts: ReportFacts }
@@ -30,6 +31,7 @@ export interface LouCase {
   checkin_ticked: boolean;
   delivered_at: string | null;
   pause_shown: boolean;
+  warm_used: string[];
   sent: string[];
   review: Layout | null;
 }
@@ -37,7 +39,7 @@ export interface LouCase {
 export const openCase = (i: { id: string; name: string; email: string; paid_at: string; report: ReportInput }, s: LouSettings): LouCase => ({
   id: i.id, name: i.name, email: i.email, stage: "paid", session: newSession(), points: [], report: i.report,
   paid_at: i.paid_at, estimate_due_at: new Date(Date.parse(i.paid_at) + s.delivery_estimate_hours * 3_600_000).toISOString(),
-  left_early_at: null, core_done: false, unsubscribed: false, checkin_ticked: false, delivered_at: null, pause_shown: false, sent: [], review: null,
+  left_early_at: null, core_done: false, unsubscribed: false, checkin_ticked: false, delivered_at: null, pause_shown: false, warm_used: [], sent: [], review: null,
 });
 
 export const status = (c: LouCase): StatusLine => statusLine(c.stage);
@@ -54,7 +56,7 @@ export function recordTime(c: LouCase, choice: TimeChoice): LouCase {
  * Saves one answer. Fails closed on an unknown question or an option the question does not offer.
  * A tap answer becomes a read-back point; typed text is stored verbatim and never read back or sent to a model (E25).
  */
-export function recordAnswer(c: LouCase, id: string, picks: string[], pool: PoolQuestion[], s: LouSettings, text: ReadBackText = loadReadBackText()): { case: LouCase; pause: boolean } {
+export function recordAnswer(c: LouCase, id: string, picks: string[], pool: PoolQuestion[], s: LouSettings, text: ReadBackText = loadReadBackText()): { case: LouCase; pause: boolean; warm: string | null } {
   const q = pool.find((p) => p.id === id);
   if (!q) throw new Error(`Unknown question: ${id}.`);
   if (q.kind === "tap") {
@@ -72,7 +74,11 @@ export function recordAnswer(c: LouCase, id: string, picks: string[], pool: Pool
   const followUps = new Set(pool.flatMap((p) => p.opens ?? []));
   const opened = Object.keys(next.session.answers).filter((k) => followUps.has(k)).length;
   const pause = decidePause({ followUpsOpened: opened, threshold: s.complexity_follow_up_threshold, manyGaps: next.report.gaps.length >= s.many_gaps_threshold, alreadyShown: next.pause_shown }) === "pause";
-  return { case: pause ? { ...next, pause_shown: true } : next, pause };
+  const events = warmEventsFor(id, picks, loadWarmTriggers());
+  if (next.session.time_choice !== null && !visibleQuestions(pool, next.session).some((p) => p.area === q.area)) events.push("section_done");
+  const w = nextWarm(events, next.warm_used);
+  if (w) next = { ...next, warm_used: [...next.warm_used, w.event] };
+  return { case: pause ? { ...next, pause_shown: true } : next, pause, warm: w?.line ?? null };
 }
 
 /** The homeowner's reply to the "few more minutes" pause. */
@@ -83,11 +89,12 @@ export function replyToPause(c: LouCase, choice: "continue" | "later", now: stri
 
 export const confirmReadBack = (c: LouCase, id: string): LouCase => ({ ...c, points: confirmPoint(c.points, id) });
 /** "Fix this": the point leaves the record and the question comes back. */
-export function fixReadBack(c: LouCase, id: string): { case: LouCase; reask: string[] } {
+export function fixReadBack(c: LouCase, id: string): { case: LouCase; reask: string[]; warm: string | null } {
   const r = fixPoint(c.points, id);
   const answers = { ...c.session.answers };
   for (const q of r.reask) delete answers[q];
-  return { case: { ...c, points: r.points, session: { ...c.session, answers } }, reask: r.reask };
+  const w = nextWarm(["fix_this"], c.warm_used);
+  return { case: { ...c, points: r.points, session: { ...c.session, answers }, warm_used: w ? [...c.warm_used, w.event] : c.warm_used }, reask: r.reask, warm: w?.line ?? null };
 }
 
 export const leaveEarly = (c: LouCase, now: string): LouCase => ({ ...go(c, "left_early"), left_early_at: now });

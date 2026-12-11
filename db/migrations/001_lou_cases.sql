@@ -19,6 +19,7 @@ create table lou_cases (
   checkin_ticked   boolean not null default false,
   delivered_at     timestamptz,
   pause_shown      boolean not null default false,
+  warm_used        text[] not null default '{}',
   sent             text[] not null default '{}',
   review           jsonb,
   created_at       timestamptz not null default now(),
