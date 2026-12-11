@@ -27,5 +27,7 @@ Fixed rules (do not change without a written decision, see docs/spec/DECISIONS.m
 
 Stage flow: paid, questioning, left_early, core_done, review_ready, delivered. Side paths: limited_delivered, reopened, closed. Status line has four values: Received, Reading, Waiting on you, Ready.
 
+Specs: docs/spec/build/ (02 to 08, plus lou_api.openapi.json). The report pipeline joins through `fromReview.ts`.
+
 Try it: `npm run demo:lou` (synthetic data, sends nothing).
 Verify everything: `npm run setup:typst` once, then `npm run check`.

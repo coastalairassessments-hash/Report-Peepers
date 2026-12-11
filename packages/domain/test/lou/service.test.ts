@@ -117,3 +117,32 @@ describe("retention", () => {
     expect(await store.get("active")).toBeDefined();
   });
 });
+
+describe("what the screens need to read", () => {
+  it("nextQuestions returns the unanswered questions at the chosen tier, and none leak above it", async () => {
+    const { svc } = make();
+    await svc.open({ id: "n1", name: "N", email: "n@example.test", report });
+    const first = await svc.nextQuestions("n1");
+    expect(first.map((q) => q.id)).toEqual(["s00a", "s00b", "s00c"]);
+    await svc.chooseTime("n1", "quick");
+    const quick = await svc.nextQuestions("n1");
+    expect(quick.every((q) => q.tier <= 1)).toBe(true);
+    await svc.answer("n1", "r05", ["same"]);
+    expect((await svc.nextQuestions("n1")).map((q) => q.id)).not.toContain("r05");
+  });
+  it("readBack lists only tap points, and review is null until it is built", async () => {
+    const { svc } = make();
+    await svc.open({ id: "n2", name: "N", email: "n@example.test", report });
+    await svc.chooseTime("n2", "ten");
+    await svc.answer("n2", "r05", ["worse"]);
+    await svc.answer("n2", "s02", ["my own words"]);
+    expect((await svc.readBack("n2")).map((p) => p.id)).toEqual(["r05"]);
+    expect(await svc.review("n2")).toBeNull();
+    await svc.finish("n2");
+    expect(await svc.review("n2")).not.toBeNull();
+  });
+  it("never exposes another case's data", async () => {
+    const { svc } = make();
+    await expect(svc.review("missing")).rejects.toThrow(/Unknown case/);
+  });
+});

@@ -1,0 +1,787 @@
+{
+ "openapi": "3.0.3",
+ "info": {
+  "title": "Looky Lou homeowner API",
+  "version": "0.1.0",
+  "description": "Draft for the engineer. Thin routes over LouService (packages/domain/src/lou/service.ts). No route returns another homeowner's data. Typed answers are stored verbatim and never echoed to a model. Never log answer text."
+ },
+ "paths": {
+  "/cases": {
+   "post": {
+    "operationId": "open",
+    "summary": "Open a case after payment (called by the payment step, not the browser)",
+    "tags": [
+     "internal"
+    ],
+    "security": [
+     {
+      "serviceKey": []
+     }
+    ],
+    "responses": {
+     "201": {
+      "description": "OK"
+     },
+     "400": {
+      "description": "Rejected: unknown question, answer not offered, or a move the stage table does not allow"
+     },
+     "401": {
+      "description": "Missing or bad link token"
+     },
+     "404": {
+      "description": "Unknown case"
+     }
+    },
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "id",
+         "name",
+         "email",
+         "report"
+        ],
+        "properties": {
+         "id": {
+          "type": "string"
+         },
+         "name": {
+          "type": "string"
+         },
+         "email": {
+          "type": "string"
+         },
+         "report": {
+          "$ref": "#/components/schemas/ReportInput"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/cases/{id}/time": {
+   "post": {
+    "operationId": "chooseTime",
+    "summary": "Save how much time the homeowner has",
+    "tags": [
+     "homeowner"
+    ],
+    "security": [
+     {
+      "caseLink": []
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "400": {
+      "description": "Rejected: unknown question, answer not offered, or a move the stage table does not allow"
+     },
+     "401": {
+      "description": "Missing or bad link token"
+     },
+     "404": {
+      "description": "Unknown case"
+     }
+    },
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "choice"
+        ],
+        "properties": {
+         "choice": {
+          "enum": [
+           "quick",
+           "ten",
+           "take_your_time"
+          ]
+         }
+        }
+       }
+      }
+     }
+    },
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     }
+    ]
+   }
+  },
+  "/cases/{id}/questions": {
+   "get": {
+    "operationId": "nextQuestions",
+    "summary": "Questions the homeowner may see now, in order",
+    "tags": [
+     "homeowner"
+    ],
+    "security": [
+     {
+      "caseLink": []
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "400": {
+      "description": "Rejected: unknown question, answer not offered, or a move the stage table does not allow"
+     },
+     "401": {
+      "description": "Missing or bad link token"
+     },
+     "404": {
+      "description": "Unknown case"
+     }
+    },
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     }
+    ]
+   }
+  },
+  "/cases/{id}/answers": {
+   "post": {
+    "operationId": "answer",
+    "summary": "Save one answer; returns the pause flag and any warm line",
+    "tags": [
+     "homeowner"
+    ],
+    "security": [
+     {
+      "caseLink": []
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "400": {
+      "description": "Rejected: unknown question, answer not offered, or a move the stage table does not allow"
+     },
+     "401": {
+      "description": "Missing or bad link token"
+     },
+     "404": {
+      "description": "Unknown case"
+     }
+    },
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "question",
+         "picks"
+        ],
+        "properties": {
+         "question": {
+          "type": "string"
+         },
+         "picks": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        }
+       }
+      }
+     }
+    },
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     }
+    ]
+   }
+  },
+  "/cases/{id}/pause-reply": {
+   "post": {
+    "operationId": "replyToPause",
+    "summary": "Reply to the few-more-minutes pause",
+    "tags": [
+     "homeowner"
+    ],
+    "security": [
+     {
+      "caseLink": []
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "400": {
+      "description": "Rejected: unknown question, answer not offered, or a move the stage table does not allow"
+     },
+     "401": {
+      "description": "Missing or bad link token"
+     },
+     "404": {
+      "description": "Unknown case"
+     }
+    },
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "choice"
+        ],
+        "properties": {
+         "choice": {
+          "enum": [
+           "continue",
+           "later"
+          ]
+         }
+        }
+       }
+      }
+     }
+    },
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     }
+    ]
+   }
+  },
+  "/cases/{id}/read-back": {
+   "get": {
+    "operationId": "readBack",
+    "summary": "The read-back points (tap answers only)",
+    "tags": [
+     "homeowner"
+    ],
+    "security": [
+     {
+      "caseLink": []
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "400": {
+      "description": "Rejected: unknown question, answer not offered, or a move the stage table does not allow"
+     },
+     "401": {
+      "description": "Missing or bad link token"
+     },
+     "404": {
+      "description": "Unknown case"
+     }
+    },
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     }
+    ]
+   }
+  },
+  "/cases/{id}/read-back/{point}/confirm": {
+   "post": {
+    "operationId": "confirm",
+    "summary": "Confirm a read-back point",
+    "tags": [
+     "homeowner"
+    ],
+    "security": [
+     {
+      "caseLink": []
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "400": {
+      "description": "Rejected: unknown question, answer not offered, or a move the stage table does not allow"
+     },
+     "401": {
+      "description": "Missing or bad link token"
+     },
+     "404": {
+      "description": "Unknown case"
+     }
+    },
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "name": "point",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     }
+    ]
+   }
+  },
+  "/cases/{id}/read-back/{point}/fix": {
+   "post": {
+    "operationId": "fix",
+    "summary": "Fix a read-back point; the question is asked again",
+    "tags": [
+     "homeowner"
+    ],
+    "security": [
+     {
+      "caseLink": []
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "400": {
+      "description": "Rejected: unknown question, answer not offered, or a move the stage table does not allow"
+     },
+     "401": {
+      "description": "Missing or bad link token"
+     },
+     "404": {
+      "description": "Unknown case"
+     }
+    },
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "name": "point",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     }
+    ]
+   }
+  },
+  "/cases/{id}/leave": {
+   "post": {
+    "operationId": "leaveEarly",
+    "summary": "Leave early; starts the clock",
+    "tags": [
+     "homeowner"
+    ],
+    "security": [
+     {
+      "caseLink": []
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "400": {
+      "description": "Rejected: unknown question, answer not offered, or a move the stage table does not allow"
+     },
+     "401": {
+      "description": "Missing or bad link token"
+     },
+     "404": {
+      "description": "Unknown case"
+     }
+    },
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     }
+    ]
+   }
+  },
+  "/cases/{id}/resume": {
+   "post": {
+    "operationId": "resume",
+    "summary": "Come back and continue",
+    "tags": [
+     "homeowner"
+    ],
+    "security": [
+     {
+      "caseLink": []
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "400": {
+      "description": "Rejected: unknown question, answer not offered, or a move the stage table does not allow"
+     },
+     "401": {
+      "description": "Missing or bad link token"
+     },
+     "404": {
+      "description": "Unknown case"
+     }
+    },
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     }
+    ]
+   }
+  },
+  "/cases/{id}/finish": {
+   "post": {
+    "operationId": "finish",
+    "summary": "Finish the questions; builds the review",
+    "tags": [
+     "homeowner"
+    ],
+    "security": [
+     {
+      "caseLink": []
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "400": {
+      "description": "Rejected: unknown question, answer not offered, or a move the stage table does not allow"
+     },
+     "401": {
+      "description": "Missing or bad link token"
+     },
+     "404": {
+      "description": "Unknown case"
+     }
+    },
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     }
+    ]
+   }
+  },
+  "/cases/{id}/review": {
+   "get": {
+    "operationId": "review",
+    "summary": "The finished review, or null until built",
+    "tags": [
+     "homeowner"
+    ],
+    "security": [
+     {
+      "caseLink": []
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "400": {
+      "description": "Rejected: unknown question, answer not offered, or a move the stage table does not allow"
+     },
+     "401": {
+      "description": "Missing or bad link token"
+     },
+     "404": {
+      "description": "Unknown case"
+     }
+    },
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     }
+    ]
+   }
+  },
+  "/cases/{id}/status": {
+   "get": {
+    "operationId": "status",
+    "summary": "One of four values: Received, Reading, Waiting on you, Ready",
+    "tags": [
+     "homeowner"
+    ],
+    "security": [
+     {
+      "caseLink": []
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "400": {
+      "description": "Rejected: unknown question, answer not offered, or a move the stage table does not allow"
+     },
+     "401": {
+      "description": "Missing or bad link token"
+     },
+     "404": {
+      "description": "Unknown case"
+     }
+    },
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     }
+    ]
+   }
+  },
+  "/internal/cases/{id}/deliver": {
+   "post": {
+    "operationId": "markDelivered",
+    "summary": "Mark delivered after the delivery email is sent",
+    "tags": [
+     "internal"
+    ],
+    "security": [
+     {
+      "serviceKey": []
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "400": {
+      "description": "Rejected: unknown question, answer not offered, or a move the stage table does not allow"
+     },
+     "401": {
+      "description": "Missing or bad link token"
+     },
+     "404": {
+      "description": "Unknown case"
+     }
+    },
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     }
+    ]
+   }
+  },
+  "/internal/timer": {
+   "post": {
+    "operationId": "runTimer",
+    "summary": "Send due emails; run every few minutes",
+    "tags": [
+     "internal"
+    ],
+    "security": [
+     {
+      "serviceKey": []
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "400": {
+      "description": "Rejected: unknown question, answer not offered, or a move the stage table does not allow"
+     },
+     "401": {
+      "description": "Missing or bad link token"
+     }
+    }
+   }
+  },
+  "/internal/purge": {
+   "post": {
+    "operationId": "purgeExpired",
+    "summary": "Delete cases past retention; run nightly",
+    "tags": [
+     "internal"
+    ],
+    "security": [
+     {
+      "serviceKey": []
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "400": {
+      "description": "Rejected: unknown question, answer not offered, or a move the stage table does not allow"
+     },
+     "401": {
+      "description": "Missing or bad link token"
+     }
+    }
+   }
+  }
+ },
+ "components": {
+  "securitySchemes": {
+   "caseLink": {
+    "type": "http",
+    "scheme": "bearer",
+    "description": "Token from the emailed link, one case only, expires with the case (see 05_SECURITY_PRIVACY_SPEC.md)"
+   },
+   "serviceKey": {
+    "type": "apiKey",
+    "in": "header",
+    "name": "X-Service-Key",
+    "description": "Server to server only"
+   }
+  },
+  "schemas": {
+   "ReportInput": {
+    "type": "object",
+    "required": [
+     "gaps",
+     "facts"
+    ],
+    "properties": {
+     "gaps": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "id",
+        "text",
+        "why",
+        "tags",
+        "importance"
+       ],
+       "properties": {
+        "id": {
+         "type": "string"
+        },
+        "text": {
+         "type": "string"
+        },
+        "why": {
+         "type": "string"
+        },
+        "tags": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "importance": {
+         "type": "integer",
+         "minimum": 1,
+         "maximum": 10
+        }
+       }
+      }
+     },
+     "facts": {
+      "type": "object",
+      "required": [
+       "states_credentials",
+       "states_basis",
+       "mentions_medical",
+       "health_statements"
+      ],
+      "properties": {
+       "states_credentials": {
+        "type": "boolean"
+       },
+       "states_basis": {
+        "type": "boolean"
+       },
+       "mentions_medical": {
+        "type": "boolean"
+       },
+       "health_statements": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

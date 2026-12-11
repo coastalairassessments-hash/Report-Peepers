@@ -126,7 +126,18 @@ Done when: a test scans the row type for any free-text field and fails if one ex
 ## 14. Spanish (E44) , PARKED until beta readiness
 Fixed Lou text and questions translated once by Cory's translator; quotes stay English beside a short Spanish explanation from approved library text; only English reports analyzed. Nothing to build now except keeping every customer-facing string in data files so it can be translated.
 
+## 14b. The rest of the spec set (added 2026-12-11)
+Case engine and service with ports: BUILT (`engine.ts`, `service.ts`; see docs/ARCHITECTURE_LOU.md).
+- `02_INTAKE_AND_PAYMENT_SPEC.md`: upload, quote, pay, open case, failures and refunds.
+- `03_SCREENS_SPEC.md`: twelve screens, rules, known gaps.
+- `lou_api.openapi.json`: the API, tested against the service (`api.test.ts`).
+- `05_SECURITY_PRIVACY_SPEC.md`: data classes, access, logging, threats.
+- `06_REPORT_INTEGRATION_SPEC.md`: adapter BUILT (`fromReview.ts`), open items.
+- `07_OPERATIONS_SPEC.md`: jobs, failure modes, monitoring, releases.
+- `08_ACCEPTANCE_AND_LAUNCH.md`: test map, end-to-end acceptance, launch gates.
+
 ## 15. Build order for Johnathan
+(Items 1 to 8 are done as logic. The next stages, in order: storage on Postgres, API routes, email adapter and timer job, screens, report-side join, payments in test mode, hardening, staging. See docs/JOHNATHAN_TASKS.md.)
 1. Settings file and validator (SET-001).
 2. Question pool file and validator (section 2).
 3. Time choice and tiers (Brick A).

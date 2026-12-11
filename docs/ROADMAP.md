@@ -6,6 +6,9 @@ Rules: plan first, no code without Cory's approval, typecheck and tests green be
 ## Added 2026-12-09
 Homeowner build specs written (`docs/spec/build/`). Looky Lou Pro proposed and reconciled with ADR-001 (`docs/spec/pro/`, E46 to E52, E56): spec only, after the homeowner product is proven. Both are on branch `pro-inspector-companion-proposal`, not yet merged.
 
+## Added 2026-12-11
+Homeowner case engine, service with ports, fake email and payments, fee quote, adapter from the report pipeline, API spec, and six specs (intake and payment, screens, security, report integration, operations, acceptance) are written and tested. Next stages need an engineer or Cory's approvals: storage, API routes, email, screens, report join, payments (test mode), staging.
+
 ## Phases
 
 | # | Phase | Status | Needs from outside |

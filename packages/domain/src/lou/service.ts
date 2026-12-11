@@ -3,7 +3,9 @@ import * as E from "./engine.js";
 import type { PoolQuestion } from "./pool.js";
 import type { LouSettings } from "./settings.js";
 import type { StatusLine } from "./status.js";
-import type { TimeChoice } from "./tiers.js";
+import { visibleQuestions, type TimeChoice } from "./tiers.js";
+import type { Layout } from "./layout.js";
+import type { Point } from "./readback.js";
 
 /** Ports: what the app plugs real things into. Fakes below are for tests and the demo. */
 export interface CaseStore {
@@ -70,6 +72,12 @@ export class LouService {
   async finish(id: string) { return this.save(E.buildReview(E.finishCore(await this.load(id)), this.d.settings)); }
   async markDelivered(id: string) { return this.save(E.deliver(await this.load(id), this.d.now())); }
   async status(id: string): Promise<StatusLine> { return E.status(await this.load(id)); }
+  /** Unanswered questions the homeowner may see now, in interview order. */
+  async nextQuestions(id: string): Promise<PoolQuestion[]> { return visibleQuestions(this.d.pool, (await this.load(id)).session); }
+  /** The read-back points (tap answers only). */
+  async readBack(id: string): Promise<Point[]> { return (await this.load(id)).points; }
+  /** The finished review, or null until it is built. */
+  async review(id: string): Promise<Layout | null> { return (await this.load(id)).review; }
 
   /**
    * The timer. For each case: work out what is due, send it, and record it only after the send succeeds,
