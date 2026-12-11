@@ -21,3 +21,7 @@ Terms 2 to 7, email and warm-line wording, the 43 answer-option sets, refund ter
 
 ## Rules from CLAUDE.md
 No contact with inspectors, no publishing findings, no deploys or payments without approval, no protected standards, no training on customer documents. Synthetic data only.
+
+
+## Local prototype (added 2026-12-11)
+`npm run demo:server --workspace packages/domain` (or `cd packages/domain && npm run demo:server`) serves http://localhost:8787: a mobile-width page that walks one synthetic case through time choice, questions, read-back and review, on fakes only (no email, payment, or database). Files: `packages/domain/demo/server.ts`, `demo/public/index.html`. Checked by a headless-browser walkthrough; no automated test yet.

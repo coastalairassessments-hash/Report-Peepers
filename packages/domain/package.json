@@ -6,7 +6,8 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "demo:lou": "tsx demo/lou-demo.ts"
+    "demo:lou": "tsx demo/lou-demo.ts",
+    "demo:server": "tsx demo/server.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
