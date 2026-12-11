@@ -146,3 +146,16 @@ describe("what the screens need to read", () => {
     await expect(svc.review("missing")).rejects.toThrow(/Unknown case/);
   });
 });
+
+describe("preference and note operations", () => {
+  it("unsubscribe, check-in tick and note are saved on the case", async () => {
+    const { svc, store } = make();
+    await svc.open({ id: "p1", name: "P", email: "p@example.test", report });
+    await svc.unsubscribe("p1");
+    await svc.tickCheckin("p1");
+    const r = await svc.addNote("p1", "g1", "my note");
+    const c = (await store.get("p1"))!;
+    expect([c.unsubscribed, c.checkin_ticked, c.notes.length]).toEqual([true, true, 1]);
+    expect(r.reply).toMatch(/Thank you/);
+  });
+});

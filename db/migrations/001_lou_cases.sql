@@ -22,6 +22,7 @@ create table lou_cases (
   warm_used        text[] not null default '{}',
   sent             text[] not null default '{}',
   review           jsonb,
+  notes            jsonb not null default '[]',
   created_at       timestamptz not null default now(),
   updated_at       timestamptz not null default now(),
   delete_after     timestamptz

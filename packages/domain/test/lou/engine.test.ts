@@ -112,3 +112,33 @@ describe("homeowner case engine", () => {
     expect(E.reopenQuoteFor({ ...open(), delivered_at: T0 }, days(T0, 40), S).fee_cents).toBe(900);
   });
 });
+
+describe("preferences and notes", () => {
+  it("unsubscribing stops reminders but the limited review still goes out", () => {
+    let c = E.recordTime(open(), "quick");
+    c = E.leaveEarly(E.recordAnswer(c, "r05", ["same"], pool, S).case, T0);
+    c = E.unsubscribe(c);
+    const sent: string[] = [];
+    c = E.tick(c, days(T0, 3), S, (k) => { sent.push(k); });
+    c = E.tick(c, days(T0, 30), S, (k) => { sent.push(k); });
+    expect(sent).toEqual(["limited_review"]);
+  });
+  it("the check-in tick sends the check-in email 7 days after delivery, once", () => {
+    let c = E.recordTime(open(), "ten");
+    c = E.buildReview(E.finishCore(E.recordAnswer(c, "r05", ["same"], pool, S).case), S);
+    c = E.deliver(c, T0);
+    c = E.tickCheckin(c);
+    const sent: string[] = [];
+    c = E.tick(c, days(T0, 6), S, (k) => { sent.push(k); });
+    c = E.tick(c, days(T0, 8), S, (k) => { sent.push(k); });
+    c = E.tick(c, days(T0, 9), S, (k) => { sent.push(k); });
+    expect(sent.filter((k) => k === "check_in")).toEqual(["check_in"]);
+  });
+  it("saves a typed note word for word and replies with the fixed thank-you", () => {
+    let c = open();
+    const r = E.addFeedbackNote(c, { finding_id: "g1", text: "I think the attic was checked." }, T0);
+    expect(r.case.notes).toEqual([{ finding_id: "g1", text: "I think the attic was checked.", at: T0, source: "typed" }]);
+    expect(r.reply).toMatch(/Thank you for telling me/);
+    expect(() => E.addFeedbackNote(c, { finding_id: "g1", text: "  " }, T0)).toThrow(/empty/);
+  });
+});

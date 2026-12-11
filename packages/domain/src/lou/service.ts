@@ -60,6 +60,13 @@ export class LouService {
     await this.save(r.case);
     return { send_link: r.send_link };
   }
+  async unsubscribe(id: string) { return this.save(E.unsubscribe(await this.load(id))); }
+  async tickCheckin(id: string) { return this.save(E.tickCheckin(await this.load(id))); }
+  async addNote(id: string, findingId: string, text: string) {
+    const r = E.addFeedbackNote(await this.load(id), { finding_id: findingId, text }, this.d.now());
+    await this.save(r.case);
+    return { reply: r.reply };
+  }
   async confirm(id: string, point: string) { return this.save(E.confirmReadBack(await this.load(id), point)); }
   async fix(id: string, point: string) {
     const r = E.fixReadBack(await this.load(id), point);

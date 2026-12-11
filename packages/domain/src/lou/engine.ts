@@ -2,6 +2,7 @@ import { answerPause, decidePause } from "./complexity.js";
 import type { EmailKind } from "./copy.js";
 import { buildLayout, type Layout, type LayoutGap, type ReportFacts } from "./layout.js";
 import type { PoolQuestion } from "./pool.js";
+import { addNote, type Note } from "./feedback.js";
 import { confirmPoint, fixPoint, whatYouToldMe, type Point } from "./readback.js";
 import { joinSentences, loadReadBackText, readBackSentence, type ReadBackText } from "./readbackText.js";
 import { loadWarmTriggers, nextWarm, warmEventsFor } from "./warm.js";
@@ -34,12 +35,13 @@ export interface LouCase {
   warm_used: string[];
   sent: string[];
   review: Layout | null;
+  notes: Note[];
 }
 
 export const openCase = (i: { id: string; name: string; email: string; paid_at: string; report: ReportInput }, s: LouSettings): LouCase => ({
   id: i.id, name: i.name, email: i.email, stage: "paid", session: newSession(), points: [], report: i.report,
   paid_at: i.paid_at, estimate_due_at: new Date(Date.parse(i.paid_at) + s.delivery_estimate_hours * 3_600_000).toISOString(),
-  left_early_at: null, core_done: false, unsubscribed: false, checkin_ticked: false, delivered_at: null, pause_shown: false, warm_used: [], sent: [], review: null,
+  left_early_at: null, core_done: false, unsubscribed: false, checkin_ticked: false, delivered_at: null, pause_shown: false, warm_used: [], sent: [], review: null, notes: [],
 });
 
 export const status = (c: LouCase): StatusLine => statusLine(c.stage);
@@ -111,6 +113,14 @@ export function buildReview(c: LouCase, s: LouSettings): LouCase {
   const told = whatYouToldMe(c.points);
   const sections = layout.sections.map((sec) => (sec.id === "what_you_told_me" ? { ...sec, intro: told.label, items: told.items } : sec));
   return { ...go(c, "review_ready"), review: { sections } };
+}
+
+export const unsubscribe = (c: LouCase): LouCase => ({ ...c, unsubscribed: true });
+export const tickCheckin = (c: LouCase): LouCase => ({ ...c, checkin_ticked: true });
+/** "Did I get something wrong?" note: typed text kept word for word, never sent to a model (E25). */
+export function addFeedbackNote(c: LouCase, i: { finding_id: string; text: string }, now: string): { case: LouCase; reply: string } {
+  const r = addNote(c.notes, { ...i, at: now });
+  return { case: { ...c, notes: r.notes }, reply: r.reply };
 }
 
 export const deliver = (c: LouCase, now: string): LouCase => ({ ...go(c, "delivered"), delivered_at: now });

@@ -695,6 +695,144 @@
      }
     }
    }
+  },
+  "/cases/{id}/unsubscribe": {
+   "post": {
+    "operationId": "unsubscribe",
+    "summary": "Stop reminders (the limited review is still sent)",
+    "tags": [
+     "homeowner"
+    ],
+    "security": [
+     {
+      "caseLink": []
+     }
+    ],
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "400": {
+      "description": "Rejected"
+     },
+     "401": {
+      "description": "Missing or bad link token"
+     },
+     "404": {
+      "description": "Unknown case"
+     }
+    }
+   }
+  },
+  "/cases/{id}/checkin": {
+   "post": {
+    "operationId": "tickCheckin",
+    "summary": "Agree to a check-in email a week after delivery",
+    "tags": [
+     "homeowner"
+    ],
+    "security": [
+     {
+      "caseLink": []
+     }
+    ],
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "400": {
+      "description": "Rejected"
+     },
+     "401": {
+      "description": "Missing or bad link token"
+     },
+     "404": {
+      "description": "Unknown case"
+     }
+    }
+   }
+  },
+  "/cases/{id}/notes": {
+   "post": {
+    "operationId": "addNote",
+    "summary": "Save a typed 'Did I get something wrong?' note",
+    "tags": [
+     "homeowner"
+    ],
+    "security": [
+     {
+      "caseLink": []
+     }
+    ],
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "400": {
+      "description": "Rejected"
+     },
+     "401": {
+      "description": "Missing or bad link token"
+     },
+     "404": {
+      "description": "Unknown case"
+     }
+    },
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "finding_id",
+         "text"
+        ],
+        "properties": {
+         "finding_id": {
+          "type": "string"
+         },
+         "text": {
+          "type": "string",
+          "maxLength": 2000
+         }
+        }
+       }
+      }
+     }
+    }
+   }
   }
  },
  "components": {
